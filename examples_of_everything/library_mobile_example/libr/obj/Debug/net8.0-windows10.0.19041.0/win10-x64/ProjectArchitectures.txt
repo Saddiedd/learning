@@ -1,0 +1,1 @@
+S:\Programming\repos\library_mobile\libr\libr.csproj;x64

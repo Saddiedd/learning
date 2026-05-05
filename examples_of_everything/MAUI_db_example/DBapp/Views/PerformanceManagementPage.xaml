@@ -1,0 +1,179 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DBapp.Views.PerformanceManagementPage"
+             xmlns:converters="clr-namespace:DBapp.Converters"
+             Title="Управление представлениями">
+    
+    <!-- ❌ УБИРАЕМ BindingContext из XAML -->
+    
+    <RefreshView x:Name="RefreshView"
+                 IsRefreshing="False">
+        
+        <ScrollView>
+            <VerticalStackLayout Spacing="15" Padding="20">
+                
+                <!-- Заголовок и кнопка добавления -->
+                <Grid ColumnDefinitions="*,Auto">
+                    <Label Grid.Column="0"
+                           Text="Управление представлениями"
+                           FontSize="20"
+                           FontAttributes="Bold"
+                           TextColor="{StaticResource Primary}"/>
+                    
+                    <Button Grid.Column="1"
+                            Text="➕ Добавить"
+                            x:Name="AddButton"
+                            BackgroundColor="{StaticResource Tertiary}"
+                            TextColor="White"
+                            HeightRequest="40"
+                            FontSize="14"/>
+                </Grid>
+
+                <!-- Панель фильтров -->
+                <Frame BackgroundColor="{StaticResource Secondary}"
+                       Padding="15"
+                       CornerRadius="10">
+                    <VerticalStackLayout Spacing="10">
+                        <Label Text="Фильтры"
+                               FontSize="16"
+                               FontAttributes="Bold"
+                               TextColor="White"/>
+                        
+                        <!-- Поиск -->
+                        <Entry x:Name="SearchEntry"
+                               Placeholder="Поиск по названию..."
+                               TextColor="Black"
+                               BackgroundColor="White"
+                               HeightRequest="45"/>
+                        
+                        <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                            <!-- Фильтр по жанру -->
+                            <Picker Grid.Column="0"
+                                    x:Name="GenrePicker"
+                                    Title="Жанр"
+                                    BackgroundColor="White"
+                                    HeightRequest="45">
+                                <Picker.Items>
+                                    <x:String>Все жанры</x:String>
+                                    <x:String>Драма</x:String>
+                                    <x:String>Комедия</x:String>
+                                    <x:String>Трагедия</x:String>
+                                    <x:String>Балет</x:String>
+                                    <x:String>Опера</x:String>
+                                    <x:String>Мюзикл</x:String>
+                                </Picker.Items>
+                            </Picker>
+                            
+                            <!-- Переключатель активности -->
+                            <Frame Grid.Column="1"
+                                   BackgroundColor="Transparent"
+                                   Padding="0">
+                                <HorizontalStackLayout Spacing="10" VerticalOptions="Center">
+                                    <CheckBox x:Name="ActiveCheckBox" 
+                                              Color="{StaticResource Primary}"
+                                              VerticalOptions="Center"
+                                              IsChecked="True"/>
+                                    <Label Text="Только активные"
+                                           TextColor="White"
+                                           FontSize="14"
+                                           VerticalOptions="Center"/>
+                                </HorizontalStackLayout>
+                            </Frame>
+                        </Grid>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- Список представлений -->
+                <CollectionView x:Name="PerformancesCollectionView"
+                              SelectionMode="None">
+                    
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <Frame Margin="0,0,0,10"
+                                   Padding="15"
+                                   CornerRadius="10"
+                                   BackgroundColor="{StaticResource Secondary}">
+                                
+                                <Grid ColumnDefinitions="*,Auto" 
+                                      RowDefinitions="Auto,Auto,Auto,Auto,Auto">
+                                    
+                                    <!-- Основная информация -->
+                                    <Label Grid.Row="0" Grid.Column="0"
+                                           Text="{Binding Title}"
+                                           FontSize="16"
+                                           FontAttributes="Bold"
+                                           TextColor="White"/>
+                                    
+                                    <Label Grid.Row="1" Grid.Column="0"
+                                           Text="{Binding Genre}"
+                                           FontSize="12"
+                                           TextColor="LightGray"/>
+                                    
+                                    <Label Grid.Row="2" Grid.Column="0"
+                                           Text="{Binding PerformanceDate, StringFormat='{0:dd.MM.yyyy HH:mm}'}"
+                                           FontSize="12"
+                                           TextColor="LightGray"/>
+                                    
+                                    <Label Grid.Row="3" Grid.Column="0"
+                                           Text="{Binding Price, StringFormat='{0} руб.'}"
+                                           FontSize="14"
+                                           FontAttributes="Bold"
+                                           TextColor="Gold"/>
+                                    
+                                    <!-- Статус -->
+                                    <Label Grid.Row="0" Grid.Column="1"
+                                           Text="{Binding IsActive, Converter={StaticResource BoolToStatusConverter}}"
+                                           FontSize="10"
+                                           FontAttributes="Bold"
+                                           TextColor="{Binding IsActive, Converter={StaticResource BoolToColorConverter}}"/>
+
+                                    <!-- Кнопки управления -->
+                                    <FlexLayout Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="2"
+                                                Wrap="Wrap"
+                                                JustifyContent="Start">
+                                        
+                                        <Button Text="✏️ Редактировать"
+                                                BackgroundColor="#3498db"
+                                                TextColor="White"
+                                                HeightRequest="30"
+                                                FontSize="10"
+                                                Margin="0,0,5,5"
+                                                Clicked="OnEditClicked"/>
+                                        
+                                        <Button Text="📊 Статистика"
+                                                BackgroundColor="#9b59b6"
+                                                TextColor="White"
+                                                HeightRequest="30"
+                                                FontSize="10"
+                                                Margin="0,0,5,5"
+                                                Clicked="OnStatsClicked"/>
+                                        
+                                        <Button Text="🗑️ Удалить"
+                                                BackgroundColor="#e74c3c"
+                                                TextColor="White"
+                                                HeightRequest="30"
+                                                FontSize="10"
+                                                Margin="0,0,5,5"
+                                                Clicked="OnDeleteClicked"/>
+                                    </FlexLayout>
+                                </Grid>
+                            </Frame>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+
+                <!-- Сообщение если нет представлений -->
+                <Label x:Name="NoDataLabel"
+                       Text="Нет представлений для отображения"
+                       FontSize="16"
+                       TextColor="{StaticResource Secondary}"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center"
+                       Margin="0,50"
+                       IsVisible="False"/>
+                
+            </VerticalStackLayout>
+        </ScrollView>
+    </RefreshView>
+</ContentPage>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage x:Class="Meetings.Views.ProfileViewPage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             Title="Мой профиль">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="16">
+
+            <!-- Фото профиля -->
+            <Frame CornerRadius="12"
+                   HasShadow="True"
+                   HorizontalOptions="Center"
+                   Padding="0"
+                   BorderColor="LightGray">
+                <Image Source="{Binding PhotoPath}"
+                       Aspect="AspectFill"
+                       WidthRequest="200"
+                       HeightRequest="200" />
+            </Frame>
+
+            <!-- Основная информация (текст, не поля) -->
+            <Label Text="Основная информация"
+                   FontSize="18"
+                   FontAttributes="Bold"
+                   Margin="0,12,0,0" />
+
+            <!-- Имя -->
+            <VerticalStackLayout Spacing="4">
+                <Label Text="Имя:"
+                       FontAttributes="Bold"
+                       FontSize="14" />
+                <Label Text="{Binding Name}"
+                       FontSize="16" />
+            </VerticalStackLayout>
+
+            <!-- Возраст -->
+            <VerticalStackLayout Spacing="4">
+                <Label Text="Возраст:"
+                       FontAttributes="Bold"
+                       FontSize="14" />
+                <Label Text="{Binding Age, StringFormat='{0} лет'}"
+                       FontSize="16" />
+            </VerticalStackLayout>
+
+            <!-- Пол -->
+            <VerticalStackLayout Spacing="4">
+                <Label Text="Пол:"
+                       FontAttributes="Bold"
+                       FontSize="14" />
+                <Label Text="{Binding Gender}"
+                       FontSize="16" />
+            </VerticalStackLayout>
+
+            <!-- Обо мне -->
+            <VerticalStackLayout Spacing="4"
+                                 Margin="0,12,0,0">
+                <Label Text="Обо мне:"
+                       FontAttributes="Bold"
+                       FontSize="14" />
+                <Label Text="{Binding Bio}"
+                       FontSize="16"
+                       LineBreakMode="WordWrap" />
+            </VerticalStackLayout>
+
+            <!-- Интересы -->
+            <VerticalStackLayout Spacing="8"
+                                 Margin="0,12,0,0">
+                <Label Text="Интересы:"
+                       FontAttributes="Bold"
+                       FontSize="14" />
+                <Label Text="{Binding InterestsText}"
+                       FontSize="16"
+                       LineBreakMode="WordWrap" />
+            </VerticalStackLayout>
+
+            <!-- Кнопка редактирования -->
+            <Button Text="Редактировать профиль"
+                    Command="{Binding EditCommand}"
+                    BackgroundColor="DodgerBlue"
+                    TextColor="White"
+                    Margin="0,24,0,0" />
+
+            <!-- Кнопка выхода -->
+            <Button Text="Выход"
+                    Command="{Binding LogoutCommand}"
+                    BackgroundColor="Transparent"
+                    TextColor="Red"
+                    BorderColor="Red"
+                    BorderWidth="1" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage x:Class="Meetings.Views.UserProfilePage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             Title="Профиль">
+
+    <Grid RowDefinitions="Auto,*" Padding="0">
+
+        
+        
+    
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="16">
+
+            <!-- Фото -->
+            <Frame CornerRadius="16"
+                   HasShadow="True"
+                   HorizontalOptions="Center">
+                <Image Source="{Binding UserProfile.PhotoPath}"
+                       Aspect="AspectFill"
+                       WidthRequest="200"
+                       HeightRequest="200" />
+            </Frame>
+
+            <!-- Основная информация -->
+            <VerticalStackLayout Spacing="8">
+                <Label Text="{Binding CurrentUser.Name}"
+                       FontSize="24"
+                       FontAttributes="Bold" />
+                <Label Text="{Binding CurrentUser.Age, StringFormat='Возраст: {0} лет'}"
+                       FontSize="16" />
+                <Label Text="{Binding CurrentUser.Gender}"
+                       FontSize="16" />
+            </VerticalStackLayout>
+
+            <!-- Об этом -->
+            <VerticalStackLayout Spacing="8">
+                <Label Text="Обо мне:"
+                       FontAttributes="Bold"
+                       FontSize="16" />
+                <Label Text="{Binding UserProfile.Bio}"
+                       FontSize="14"
+                       LineBreakMode="WordWrap" />
+            </VerticalStackLayout>
+
+            <!-- Интересы -->
+            <VerticalStackLayout Spacing="8">
+                <Label Text="Интересы:"
+                       FontAttributes="Bold"
+                       FontSize="16" />
+                <FlexLayout BindableLayout.ItemsSource="{Binding InterestsList}"
+                            Wrap="Wrap">
+                    <BindableLayout.ItemTemplate>
+                        <DataTemplate>
+                            <Frame CornerRadius="20"
+                                   Padding="12,6"
+                                   BackgroundColor="LightBlue"
+                                   HasShadow="False">
+                                <Label Text="{Binding .}"
+                                       FontSize="12" />
+                            </Frame>
+                        </DataTemplate>
+                    </BindableLayout.ItemTemplate>
+                </FlexLayout>
+            </VerticalStackLayout>
+
+            <!-- Кнопки действия -->
+            <Grid ColumnDefinitions="*,*,*" ColumnSpacing="8" Margin="0,12,0,0">
+                <Button Grid.Column="0"
+                        Text="Нравится ❤️"
+                        Command="{Binding LikeCommand}"
+                        BackgroundColor="LightGreen" />
+                <Button Grid.Column="1"
+                        Text="Чат 💬"
+                        Command="{Binding ChatCommand}"
+                        BackgroundColor="DodgerBlue"
+                        TextColor="White" />
+                <Button Grid.Column="2"
+                        Text="Не нравится 👎"
+                        Command="{Binding DislikeCommand}"
+                        BackgroundColor="LightGray" />
+            </Grid>
+
+            <!-- Кнопка жалобы -->
+            <Button Text="Пожаловаться"
+                    Command="{Binding ComplainCommand}"
+                    BackgroundColor="Red"
+                    TextColor="White"
+                    Margin="0,8,0,0" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+        <Button Text="✕"
+                Clicked="OnBackClicked"
+                BackgroundColor="DodgerBlue"
+                TextColor="White"
+                CornerRadius="25"
+                Padding="0"
+                WidthRequest="50"
+                HeightRequest="50"
+                FontSize="24"
+                VerticalOptions="Start"
+                HorizontalOptions="End"
+                Margin="0,16,16,0"
+                ZIndex="100" />
+
+
+    </Grid>
+</ContentPage>

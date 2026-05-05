@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage x:Class="Meetings.Views.MatchesPage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             Title="Симпатии">
+
+    <Grid RowDefinitions="Auto,*,Auto" Padding="16">
+
+        <!-- Заголовок и кнопка обновления -->
+        <Grid Grid.Row="0" ColumnDefinitions="*,Auto" VerticalOptions="Center">
+            <Label Grid.Column="0"
+                   Text="Взаимные симпатии"
+                   FontSize="20"
+                   FontAttributes="Bold" />
+
+            <Button Grid.Column="1"
+                    Text="⟳"
+                    Command="{Binding RefreshCommand}"
+                    BackgroundColor="Transparent"
+                    TextColor="DodgerBlue"
+                    FontSize="20"
+                    WidthRequest="40"
+                    HeightRequest="40" />
+        </Grid>
+
+        <!-- Список матчей -->
+        <CollectionView Grid.Row="1"
+                        ItemsSource="{Binding Matches}"
+                        SelectionMode="None"
+                        EmptyView="Нет взаимных симпатий">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame CornerRadius="12"
+                           Padding="12"
+                           Margin="4"
+                           HasShadow="True"
+                           BackgroundColor="White">
+                        <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+
+                            <VerticalStackLayout Grid.Column="0" Spacing="8">
+                                <Label Text="{Binding Name}"
+                                       FontAttributes="Bold"
+                                       FontSize="16"
+                                       TextColor="Black" />
+                                <Label Text="{Binding Age, StringFormat='Возраст: {0}'}"
+                                       TextColor="Gray" />
+                                <Label Text="{Binding Gender}"
+                                       TextColor="Gray" />
+                                <!-- Дата матча -->
+                                <Label Text="{Binding MatchDate, StringFormat='С {0:dd.MM.yyyy}'}"
+                                       FontSize="10"
+                                       TextColor="LightGray" />
+                                <!-- Отладочная информация -->
+                                <Label Text="{Binding ID, StringFormat='ID: {0}'}"
+                                       FontSize="8"
+                                       TextColor="LightGray" />
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout Grid.Column="1"
+                                                VerticalOptions="Center"
+                                                Spacing="4">
+                                <Button Text="💬 Чат"
+                                        Padding="12,8"
+                                        BackgroundColor="DodgerBlue"
+                                        TextColor="White"
+                                        CornerRadius="8"
+                                        FontSize="14"
+                                        HeightRequest="40"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.OpenChatCommand}"
+                                        CommandParameter="{Binding ID}" />
+                                <Button Text="👤 Профиль"
+                                        Padding="12,8"
+                                        BackgroundColor="LightGray"
+                                        TextColor="Black"
+                                        CornerRadius="8"
+                                        FontSize="14"
+                                        HeightRequest="40"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.ViewProfileCommand}"
+                                        CommandParameter="{Binding ID}" />
+                            </VerticalStackLayout>
+
+                        </Grid>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <!-- Индикатор загрузки -->
+        <ActivityIndicator Grid.RowSpan="3"
+                           IsRunning="{Binding IsBusy}"
+                           IsVisible="{Binding IsBusy}"
+                           HorizontalOptions="Center"
+                           VerticalOptions="Center" />
+
+        <!-- Отладочная информация -->
+        <Label Grid.Row="2"
+               Text="{Binding Matches.Count, StringFormat='Найдено матчей: {0}'}"
+               FontSize="12"
+               TextColor="Gray"
+               HorizontalOptions="Center"
+               Margin="0,8" />
+
+    </Grid>
+</ContentPage>

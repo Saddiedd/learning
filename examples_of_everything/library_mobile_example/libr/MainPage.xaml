@@ -1,0 +1,203 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewmodels="clr-namespace:libr.ViewModels"
+             x:Class="libr.MainPage"
+             Title="Моя библиотека">
+
+    <ContentPage.BindingContext>
+        <viewmodels:BooksViewModel/>
+    </ContentPage.BindingContext>
+
+    <Grid RowDefinitions="Auto,Auto,*,Auto" 
+          ColumnDefinitions="*" 
+          Padding="10"
+          RowSpacing="10">
+
+        <!-- Заголовок -->
+        <Label Text="📚 Моя библиотека" 
+               FontSize="28" 
+               FontAttributes="Bold" 
+               HorizontalOptions="Center"
+               Grid.Row="0"/>
+
+        <!-- Поиск -->
+        <Frame Grid.Row="1" 
+               CornerRadius="10" 
+               BackgroundColor="#111111">
+            <HorizontalStackLayout Spacing="10">
+                <Image Source="search.png" 
+                       WidthRequest="20" 
+                       HeightRequest="20" 
+                       VerticalOptions="Center"/>
+                <Entry Placeholder="Поиск по названию, автору или жанру..." 
+                       Text="{Binding SearchText}"
+                       HorizontalOptions="FillAndExpand"/>
+            </HorizontalStackLayout>
+        </Frame>
+
+        <!-- Список книг -->
+        <CollectionView Grid.Row="2" 
+                        ItemsSource="{Binding FilteredBooks}"
+                        SelectedItem="{Binding SelectedBook}"
+                        SelectionMode="Single">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Padding="15" 
+                           CornerRadius="10" 
+                           Margin="0,0,0,10"
+                           BackgroundColor="{Binding IsRead, Converter={StaticResource ReadStatusToColorConverter}}">
+                        <Grid ColumnDefinitions="*,Auto" 
+                              RowDefinitions="Auto,Auto,Auto,Auto">
+                            <Label Text="{Binding Title}" 
+                                   FontSize="18" 
+                                   TextColor="Black"
+                                   FontAttributes="Bold"
+                                   Grid.Column="0" 
+                                   Grid.Row="0"/>
+
+                            <Label Text="{Binding Author}" 
+                                   FontSize="14" 
+                                   TextColor="Gray"
+                                   Grid.Column="0" 
+                                   Grid.Row="1"/>
+
+                            <Label Text="{Binding Genre}" 
+                                   FontSize="12" 
+                                   TextColor="DarkGray"
+                                   Grid.Column="0" 
+                                   Grid.Row="2"/>
+
+                            <HorizontalStackLayout Grid.Column="0" 
+                                                   Grid.Row="3" 
+                                                   Spacing="10">
+                                <Label Text="{Binding Year}"
+                                       TextColor="Black"
+                                       FontSize="12"/>
+                                <Label Text="✓ Прочитана" 
+                                       FontSize="12" 
+                                       TextColor="Green"
+                                       IsVisible="{Binding IsRead}"/>
+                            </HorizontalStackLayout>
+
+                            <Image Source="star.png" 
+                                   WidthRequest="20" 
+                                   HeightRequest="20"
+                                   Grid.Column="1" 
+                                   Grid.Row="0"
+                                   IsVisible="{Binding IsRead}"/>
+                        </Grid>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <!-- Панель управления и детали книги -->
+        <Grid Grid.Row="3" 
+              ColumnDefinitions="*,*" 
+              RowDefinitions="Auto,Auto"
+              RowSpacing="10">
+
+            <!-- Кнопки управления -->
+            <HorizontalStackLayout Grid.Column="0" 
+                                   Grid.Row="0" 
+                                   Spacing="10">
+                <Button Text="➕ Добавить" 
+                        Command="{Binding AddBookCommand}"
+                        BackgroundColor="#4CAF50"
+                        TextColor="White"
+                        CornerRadius="20"/>
+
+                <Button Text="🗑️ Удалить" 
+                        Command="{Binding DeleteBookCommand}"
+                        IsEnabled="{Binding IsBookSelected}"
+                        BackgroundColor="#F44336"
+                        TextColor="White"
+                        CornerRadius="20"/>
+            </HorizontalStackLayout>
+
+            <!-- Детали выбранной книги -->
+            <Frame Grid.Column="0" 
+                   Grid.Row="1" 
+                   Grid.ColumnSpan="2"
+                   CornerRadius="10" 
+                   BackgroundColor="#e3f2fd"
+                   IsVisible="{Binding IsBookSelected}"
+                   Padding="15">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="📖 Редактирование книги"
+                           TextColor="Black"
+                           FontAttributes="Bold"/>
+
+                    <Grid ColumnDefinitions="Auto,*" 
+                          RowDefinitions="Auto,Auto,Auto,Auto,Auto" 
+                          RowSpacing="10">
+
+                        <Label Text="Название:" 
+                               TextColor="Gray"
+                               Grid.Column="0" 
+                               Grid.Row="0"/>
+                        <Entry Text="{Binding SelectedBook.Title}" 
+                               TextColor="Black"
+                               Grid.Column="1" 
+                               Grid.Row="0"/>
+
+                        <Label Text="Автор:"
+                               TextColor="Gray"
+                               Grid.Column="0" 
+                               Grid.Row="1"/>
+                        <Entry Text="{Binding SelectedBook.Author}"
+                               TextColor="Black"
+                               Grid.Column="1" 
+                               Grid.Row="1"/>
+
+                        <Label Text="Год:"
+                               TextColor="Gray"
+                               Grid.Column="0" 
+                               Grid.Row="2"/>
+                        <Entry Text="{Binding SelectedBook.Year}"
+                               TextColor="Black"
+                               Keyboard="Numeric"
+                               Grid.Column="1" 
+                               Grid.Row="2"/>
+
+                        <Label Text="Жанр:"
+                               TextColor="Gray"
+                               Grid.Column="0" 
+                               Grid.Row="3"/>
+                        <Entry Text="{Binding SelectedBook.Genre}"
+                               TextColor="Black"
+                               Grid.Column="1" 
+                               Grid.Row="3"/>
+
+                        <HorizontalStackLayout Grid.Column="1" 
+                                               Grid.Row="4" 
+                                               Spacing="10">
+                            <CheckBox IsChecked="{Binding SelectedBook.IsRead}" 
+                                      VerticalOptions="Center"/>
+                            <Label Text="Прочитана"
+                                   TextColor="Black"
+                                   VerticalOptions="Center"/>
+                        </HorizontalStackLayout>
+                    </Grid>
+
+                    <HorizontalStackLayout Spacing="10" 
+                                           HorizontalOptions="End">
+                        <Button Text="✅ Сохранить" 
+                                Command="{Binding UpdateBookCommand}"
+                                BackgroundColor="#2196F3"
+                                TextColor="White"/>
+                        <Button Text="🔄 Прочитана/Не прочитана" 
+                                Command="{Binding ToggleReadStatusCommand}"
+                                BackgroundColor="#FF9800"
+                                TextColor="White"/>
+                        <Button Text="✖️ Отменить" 
+                                Command="{Binding ClearSelectionCommand}"
+                                BackgroundColor="#9E9E9E"
+                                TextColor="White"/>
+                    </HorizontalStackLayout>
+                </VerticalStackLayout>
+            </Frame>
+        </Grid>
+    </Grid>
+</ContentPage>

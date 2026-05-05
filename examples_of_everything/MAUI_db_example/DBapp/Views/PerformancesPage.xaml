@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DBapp.Views.PerformancesPage"
+             xmlns:viewmodels="clr-namespace:DBapp.ViewModels"
+             xmlns:models="clr-namespace:DBapp.Models"
+             Title="Афиша представлений">
+
+	
+
+	<RefreshView IsRefreshing="{Binding IsBusy}"
+                 Command="{Binding RefreshCommand}">
+
+		<CollectionView ItemsSource="{Binding Performances}"
+                        SelectionMode="None">
+
+			<CollectionView.ItemTemplate>
+				<DataTemplate x:DataType="models:Performance">
+
+					<Frame Margin="10"
+                           Padding="15"
+                           CornerRadius="10"
+                           BackgroundColor="{StaticResource Secondary}">
+
+						<Frame.GestureRecognizers>
+							<TapGestureRecognizer
+                                Command="{Binding Source={RelativeSource AncestorType={x:Type viewmodels:PerformancesViewModel}}, Path=PerformanceTappedCommand}"
+                                CommandParameter="{Binding .}"/>
+						</Frame.GestureRecognizers>
+
+						<Grid ColumnDefinitions="Auto,*"
+                              RowDefinitions="Auto,Auto,Auto,Auto,Auto">
+
+							<Image Grid.Row="0" Grid.RowSpan="5"
+                                   Grid.Column="0"
+                                   Source="{Binding ImageUrl}"
+                                   WidthRequest="80"
+                                   HeightRequest="100"
+                                   Aspect="AspectFill"/>
+
+							<Label Grid.Row="0" Grid.Column="1"
+                                   Text="{Binding Title}"
+                                   FontSize="18"
+                                   FontAttributes="Bold"
+                                   TextColor="White"
+                                   Margin="10,0,0,0"/>
+
+							<Label Grid.Row="1" Grid.Column="1"
+                                   Text="{Binding PerformanceDate, StringFormat='{0:dd.MM.yyyy HH:mm}'}"
+                                   FontSize="14"
+                                   TextColor="LightGray"
+                                   Margin="10,5,0,0"/>
+
+							<Label Grid.Row="2" Grid.Column="1"
+                                   Text="{Binding Genre}"
+                                   FontSize="14"
+                                   TextColor="LightGray"
+                                   Margin="10,0,0,0"/>
+
+							<Label Grid.Row="3" Grid.Column="1"
+                                   Text="{Binding Price, StringFormat='От {0} руб.'}"
+                                   FontSize="16"
+                                   FontAttributes="Bold"
+                                   TextColor="Gold"
+                                   Margin="10,5,0,0"/>
+
+							<Button Grid.Row="4" Grid.Column="1"
+                                    Text="🛒 Забронировать"
+                                    Command="{Binding Source={RelativeSource AncestorType={x:Type viewmodels:PerformancesViewModel}}, Path=PerformanceSelectedCommand}"
+                                    CommandParameter="{Binding .}"
+                                    BackgroundColor="{StaticResource Primary}"
+                                    TextColor="White"
+                                    Margin="10,10,0,0"
+                                    HeightRequest="35"
+                                    FontSize="12"/>
+                            <!-- Кнопка быстрого бронирования -->
+                            <Button Grid.Row="4" Grid.Column="1"
+                                    Text="🛒 Забронировать"
+                                    Command="{Binding Source={RelativeSource AncestorType={x:Type viewmodels:PerformancesViewModel}}, Path=PerformanceSelectedCommand}"
+                                    CommandParameter="{Binding .}"
+                                    BackgroundColor="{StaticResource Primary}"
+                                    TextColor="White"
+                                    Margin="10,10,0,0"
+                                    HeightRequest="35"
+                                    FontSize="12"/>
+
+                                                        <!-- Кнопка управления (только для менеджеров) -->
+                            <Button Grid.Row="4" Grid.Column="1"
+                                    Text="⚙️ Управление"
+                                    Command="{Binding Source={RelativeSource AncestorType={x:Type viewmodels:PerformancesViewModel}}, Path=PerformanceTappedCommand}"
+                                    CommandParameter="{Binding .}"
+                                    BackgroundColor="{StaticResource Tertiary}"
+                                    TextColor="White"
+                                    Margin="10,10,0,0"
+                                    HeightRequest="35"
+                                    FontSize="12"
+                                    IsVisible="{Binding Source={RelativeSource AncestorType={x:Type viewmodels:PerformancesViewModel}}, Path=CanManagePerformances}"/>
+                        </Grid>
+					</Frame>
+				</DataTemplate>
+			</CollectionView.ItemTemplate>
+		</CollectionView>
+	</RefreshView>
+</ContentPage>

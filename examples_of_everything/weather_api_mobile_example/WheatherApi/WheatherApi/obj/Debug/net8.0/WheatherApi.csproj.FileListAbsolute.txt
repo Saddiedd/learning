@@ -1,0 +1,14 @@
+S:\Programming\repos\WheatherApi\WheatherApi\obj\Debug\net8.0\WheatherApi.GeneratedMSBuildEditorConfig.editorconfig
+S:\Programming\repos\WheatherApi\WheatherApi\obj\Debug\net8.0\WheatherApi.AssemblyInfoInputs.cache
+S:\Programming\repos\WheatherApi\WheatherApi\obj\Debug\net8.0\WheatherApi.AssemblyInfo.cs
+S:\Programming\repos\WheatherApi\WheatherApi\obj\Debug\net8.0\WheatherApi.csproj.CoreCompileInputs.cache
+S:\Programming\repos\WheatherApi\WheatherApi\bin\Debug\net8.0\WheatherApi.exe
+S:\Programming\repos\WheatherApi\WheatherApi\bin\Debug\net8.0\WheatherApi.deps.json
+S:\Programming\repos\WheatherApi\WheatherApi\bin\Debug\net8.0\WheatherApi.runtimeconfig.json
+S:\Programming\repos\WheatherApi\WheatherApi\bin\Debug\net8.0\WheatherApi.dll
+S:\Programming\repos\WheatherApi\WheatherApi\bin\Debug\net8.0\WheatherApi.pdb
+S:\Programming\repos\WheatherApi\WheatherApi\obj\Debug\net8.0\WheatherApi.dll
+S:\Programming\repos\WheatherApi\WheatherApi\obj\Debug\net8.0\refint\WheatherApi.dll
+S:\Programming\repos\WheatherApi\WheatherApi\obj\Debug\net8.0\WheatherApi.pdb
+S:\Programming\repos\WheatherApi\WheatherApi\obj\Debug\net8.0\WheatherApi.genruntimeconfig.cache
+S:\Programming\repos\WheatherApi\WheatherApi\obj\Debug\net8.0\ref\WheatherApi.dll

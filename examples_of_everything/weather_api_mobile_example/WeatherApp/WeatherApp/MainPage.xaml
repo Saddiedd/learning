@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MarineWeatherApp.MainPage"
+             Title="Морская погода">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <!-- Заголовок -->
+            <Label Text="Морская погода" 
+                   FontSize="24" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Center" 
+                   TextColor="#2C3E50" />
+
+            <!-- Поле для ввода города -->
+            <Frame BackgroundColor="#F8F9FA" 
+                   BorderColor="#DEE2E6" 
+                   CornerRadius="10" 
+                   Padding="15">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Город:" 
+                           FontSize="16" 
+                           FontAttributes="Bold" 
+                           TextColor="#495057"/>
+                    <Entry x:Name="CityEntry" 
+                           Text="Volgograd" 
+                           Placeholder="Введите название города..."
+                           BackgroundColor="White"
+                           TextColor="#212529"/>
+                    <Label Text="Количество дней:" 
+                           FontSize="16" 
+                           FontAttributes="Bold" 
+                           TextColor="#495057"/>
+                    <Picker x:Name="DaysPicker" 
+                            SelectedIndex="0"
+                            BackgroundColor="White"
+                            TextColor="#212529">
+                        <Picker.Items>
+                            <x:String>1</x:String>
+                            <x:String>2</x:String>
+                            <x:String>3</x:String>
+                        </Picker.Items>
+                    </Picker>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Кнопки запроса -->
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                <Button x:Name="MarineButton" 
+                        Text="Морская погода" 
+                        Clicked="OnMarineClicked"
+                        BackgroundColor="#3498DB"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        CornerRadius="10"
+                        HeightRequest="50"/>
+
+                <Button Grid.Column="1" 
+                        Text="Очистить" 
+                        Clicked="OnClearClicked"
+                        BackgroundColor="#95A5A6"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        CornerRadius="10"
+                        HeightRequest="50"/>
+            </Grid>
+
+            <!-- Индикатор загрузки -->
+            <ActivityIndicator x:Name="LoadingIndicator" 
+                               IsVisible="False" 
+                               Color="#3498DB"
+                               HorizontalOptions="Center"
+                               VerticalOptions="Center"/>
+
+            <!-- Результаты -->
+            <Frame x:Name="ResultsFrame" 
+                   IsVisible="False"
+                   BackgroundColor="#FFFFFF" 
+                   BorderColor="#3498DB" 
+                   CornerRadius="10" 
+                   Padding="15">
+                <VerticalStackLayout Spacing="12">
+
+                    <!-- Заголовок результатов -->
+                    <Label x:Name="ResultsHeader" 
+                           FontSize="18" 
+                           FontAttributes="Bold" 
+                           TextColor="#2C3E50" 
+                           HorizontalOptions="Center"/>
+
+                    <!-- Основная информация о местоположении -->
+                    <Frame BackgroundColor="#EBF5FB" 
+                           CornerRadius="8" 
+                           Padding="10">
+                        <VerticalStackLayout Spacing="5">
+                            <Label x:Name="LocationInfo" 
+                                   FontSize="14" 
+                                   TextColor="#2C3E50"/>
+                            <Label x:Name="CoordinatesInfo" 
+                                   FontSize="12" 
+                                   TextColor="#566573"/>
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <!-- Контейнер для прогноза -->
+                    <VerticalStackLayout x:Name="ForecastContainer" Spacing="10" />
+
+                    <!-- Почасовой прогноз -->
+                    <Frame BackgroundColor="#F4F6F6" 
+                           CornerRadius="8" 
+                           Padding="10">
+                        <VerticalStackLayout Spacing="8">
+                            <Label Text="Ближайшие часы:" 
+                                   FontSize="14" 
+                                   FontAttributes="Bold" 
+                                   TextColor="#2C3E50"/>
+                            <VerticalStackLayout x:Name="HourlyContainer" Spacing="5" />
+                        </VerticalStackLayout>
+                    </Frame>
+
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Сообщение об ошибке -->
+            <Label x:Name="ErrorLabel" 
+                   IsVisible="False" 
+                   FontSize="14" 
+                   TextColor="#E74C3C" 
+                   HorizontalOptions="Center" 
+                   HorizontalTextAlignment="Center"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

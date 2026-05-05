@@ -1,0 +1,752 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "S:\\Programming\\repos\\DBapp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\viewmodels\\bookingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\viewmodels\\bookingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\viewmodels\\perfomancesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\viewmodels\\perfomancesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\views\\performancespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\views\\performancespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\views\\bookingspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\views\\bookingspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\views\\bookingspage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\views\\bookingspage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\views\\performancespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\views\\performancespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\viewmodels\\editperformanceviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\viewmodels\\editperformanceviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\viewmodels\\addperformanceviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\viewmodels\\addperformanceviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\viewmodels\\bookingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\viewmodels\\bookingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|S:\\Programming\\repos\\DBapp\\DBapp\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DBapp\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\viewmodels\\performancemanagementviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\viewmodels\\performancemanagementviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\views\\performancemanagementpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\views\\performancemanagementpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\views\\addperformancepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\views\\addperformancepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\views\\bookingpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\views\\bookingpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\views\\performancemanagementpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\views\\performancemanagementpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\views\\editperformancepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\views\\editperformancepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\converters\\availabletocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\converters\\availabletocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\views\\performancemanagementpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\views\\performancemanagementpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\services\\performancemanagementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\services\\performancemanagementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\services\\usermanagementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\services\\usermanagementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\converters\\booltostatusconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\converters\\booltostatusconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\models\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\models\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\models\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\models\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\models\\performance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\models\\performance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\converters\\counttovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\converters\\counttovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\converters\\statustocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\converters\\statustocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\views\\bookingpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\views\\bookingpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|s:\\programming\\repos\\dbapp\\dbapp\\views\\mainpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1552301C-83BF-46AC-B26E-FCE20B19E51E}|DBapp\\DBapp.csproj|solutionrelative:dbapp\\views\\mainpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "DBapp\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "DBapp\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T23:38:11Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\MainPage.xaml",
+              "RelativeDocumentMoniker": "DBapp\\Views\\MainPage.xaml",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\MainPage.xaml",
+              "RelativeToolTip": "DBapp\\Views\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-14T23:00:46.622Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookingsViewModel.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\ViewModels\\BookingsViewModel.cs",
+              "RelativeDocumentMoniker": "DBapp\\ViewModels\\BookingsViewModel.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\ViewModels\\BookingsViewModel.cs",
+              "RelativeToolTip": "DBapp\\ViewModels\\BookingsViewModel.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAswJkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T00:58:32.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PerfomancesViewModel.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\ViewModels\\PerfomancesViewModel.cs",
+              "RelativeDocumentMoniker": "DBapp\\ViewModels\\PerfomancesViewModel.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\ViewModels\\PerfomancesViewModel.cs",
+              "RelativeToolTip": "DBapp\\ViewModels\\PerfomancesViewModel.cs",
+              "ViewState": "AgIAAPgBAAAAAAAAAAAwwAECAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:01:47.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "DBapp\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "DBapp\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAALMAAAAAAAAAAAAuwMUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T00:55:52.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "DBapp\\Views\\MainPage.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\MainPage.xaml.cs",
+              "RelativeToolTip": "DBapp\\Views\\MainPage.xaml.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAgwLcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:59:14.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\MainPage.xaml",
+              "RelativeDocumentMoniker": "DBapp\\Views\\MainPage.xaml",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\MainPage.xaml",
+              "RelativeToolTip": "DBapp\\Views\\MainPage.xaml",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAAGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-15T00:55:35.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "DBapp\\MauiProgram.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\MauiProgram.cs",
+              "RelativeToolTip": "DBapp\\MauiProgram.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwCgAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:53:51.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PerformancesPage.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\PerformancesPage.xaml.cs",
+              "RelativeDocumentMoniker": "DBapp\\Views\\PerformancesPage.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\PerformancesPage.xaml.cs",
+              "RelativeToolTip": "DBapp\\Views\\PerformancesPage.xaml.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:43:13.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BookingsPage.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\BookingsPage.xaml.cs",
+              "RelativeDocumentMoniker": "DBapp\\Views\\BookingsPage.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\BookingsPage.xaml.cs",
+              "RelativeToolTip": "DBapp\\Views\\BookingsPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:31:42.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BookingsPage.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\BookingsPage.xaml",
+              "RelativeDocumentMoniker": "DBapp\\Views\\BookingsPage.xaml",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\BookingsPage.xaml",
+              "RelativeToolTip": "DBapp\\Views\\BookingsPage.xaml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAACYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-15T13:17:45.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PerformancesPage.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\PerformancesPage.xaml",
+              "RelativeDocumentMoniker": "DBapp\\Views\\PerformancesPage.xaml",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\PerformancesPage.xaml",
+              "RelativeToolTip": "DBapp\\Views\\PerformancesPage.xaml",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAkwGcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-15T02:34:49.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Services\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "DBapp\\Services\\DatabaseService.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Services\\DatabaseService.cs",
+              "RelativeToolTip": "DBapp\\Services\\DatabaseService.cs",
+              "ViewState": "AgIAACECAAAAAAAAAAAQwDMCAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:48:57.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "DBapp\\Models\\Booking.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Models\\Booking.cs",
+              "RelativeToolTip": "DBapp\\Models\\Booking.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:03:12.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "DBapp\\App.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\App.xaml.cs",
+              "RelativeToolTip": "DBapp\\App.xaml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:18:00.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "DBapp\\AppShell.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\AppShell.xaml.cs",
+              "RelativeToolTip": "DBapp\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:18:07.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "DBapp\\Services\\AuthService.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Services\\AuthService.cs",
+              "RelativeToolTip": "DBapp\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwGYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:48:31.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\AppShell.xaml",
+              "RelativeDocumentMoniker": "DBapp\\AppShell.xaml",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\AppShell.xaml",
+              "RelativeToolTip": "DBapp\\AppShell.xaml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAkwB4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-15T01:03:53.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Constants.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Constants.cs",
+              "RelativeDocumentMoniker": "DBapp\\Constants.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Constants.cs",
+              "RelativeToolTip": "DBapp\\Constants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:27:09.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EditPerformanceViewModel.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\ViewModels\\EditPerformanceViewModel.cs",
+              "RelativeDocumentMoniker": "DBapp\\ViewModels\\EditPerformanceViewModel.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\ViewModels\\EditPerformanceViewModel.cs",
+              "RelativeToolTip": "DBapp\\ViewModels\\EditPerformanceViewModel.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAwwLsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T03:03:46.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AddPerformanceViewModel.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\ViewModels\\AddPerformanceViewModel.cs",
+              "RelativeDocumentMoniker": "DBapp\\ViewModels\\AddPerformanceViewModel.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\ViewModels\\AddPerformanceViewModel.cs",
+              "RelativeToolTip": "DBapp\\ViewModels\\AddPerformanceViewModel.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAuwJEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T03:01:57.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BookingViewModel.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\ViewModels\\BookingViewModel.cs",
+              "RelativeDocumentMoniker": "DBapp\\ViewModels\\BookingViewModel.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\ViewModels\\BookingViewModel.cs",
+              "RelativeToolTip": "DBapp\\ViewModels\\BookingViewModel.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAwwIYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:39:24.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "App.g.i.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeDocumentMoniker": "DBapp\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeToolTip": "DBapp\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAhwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:03:18.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "App.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\App.xaml",
+              "RelativeDocumentMoniker": "DBapp\\App.xaml",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\App.xaml",
+              "RelativeToolTip": "DBapp\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-15T01:17:56.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PerformanceManagementViewModel.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\ViewModels\\PerformanceManagementViewModel.cs",
+              "RelativeDocumentMoniker": "DBapp\\ViewModels\\PerformanceManagementViewModel.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\ViewModels\\PerformanceManagementViewModel.cs",
+              "RelativeToolTip": "DBapp\\ViewModels\\PerformanceManagementViewModel.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwB4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:20:44.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PerformanceManagementPage.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\PerformanceManagementPage.xaml.cs",
+              "RelativeDocumentMoniker": "DBapp\\Views\\PerformanceManagementPage.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\PerformanceManagementPage.xaml.cs",
+              "RelativeToolTip": "DBapp\\Views\\PerformanceManagementPage.xaml.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAswK8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:38:27.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AddPerformancePage.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\AddPerformancePage.xaml.cs",
+              "RelativeDocumentMoniker": "DBapp\\Views\\AddPerformancePage.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\AddPerformancePage.xaml.cs",
+              "RelativeToolTip": "DBapp\\Views\\AddPerformancePage.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T03:02:54.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "BookingPage.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\BookingPage.xaml",
+              "RelativeDocumentMoniker": "DBapp\\Views\\BookingPage.xaml",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\BookingPage.xaml",
+              "RelativeToolTip": "DBapp\\Views\\BookingPage.xaml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-15T00:59:50.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PerformanceManagementPage.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\PerformanceManagementPage.xaml",
+              "RelativeDocumentMoniker": "DBapp\\Views\\PerformanceManagementPage.xaml",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\PerformanceManagementPage.xaml",
+              "RelativeToolTip": "DBapp\\Views\\PerformanceManagementPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-15T02:40:53.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "EditPerformancePage.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\EditPerformancePage.xaml.cs",
+              "RelativeDocumentMoniker": "DBapp\\Views\\EditPerformancePage.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\EditPerformancePage.xaml.cs",
+              "RelativeToolTip": "DBapp\\Views\\EditPerformancePage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T03:04:34.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AvailableToColorConverter.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Converters\\AvailableToColorConverter.cs",
+              "RelativeDocumentMoniker": "DBapp\\Converters\\AvailableToColorConverter.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Converters\\AvailableToColorConverter.cs",
+              "RelativeToolTip": "DBapp\\Converters\\AvailableToColorConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:41:40.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PerformanceManagementPage.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\PerformanceManagementPage.xaml",
+              "RelativeDocumentMoniker": "DBapp\\Views\\PerformanceManagementPage.xaml",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\PerformanceManagementPage.xaml",
+              "RelativeToolTip": "DBapp\\Views\\PerformanceManagementPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-15T02:39:53.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "PerformanceManagementService.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Services\\PerformanceManagementService.cs",
+              "RelativeDocumentMoniker": "DBapp\\Services\\PerformanceManagementService.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Services\\PerformanceManagementService.cs",
+              "RelativeToolTip": "DBapp\\Services\\PerformanceManagementService.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAACUAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:21:19.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UserManagementService.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Services\\UserManagementService.cs",
+              "RelativeDocumentMoniker": "DBapp\\Services\\UserManagementService.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Services\\UserManagementService.cs",
+              "RelativeToolTip": "DBapp\\Services\\UserManagementService.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAQwHAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:49:32.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "BoolToStatusConverter.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Converters\\BoolToStatusConverter.cs",
+              "RelativeDocumentMoniker": "DBapp\\Converters\\BoolToStatusConverter.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Converters\\BoolToStatusConverter.cs",
+              "RelativeToolTip": "DBapp\\Converters\\BoolToStatusConverter.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAQwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:15:49.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "DBapp\\Views\\LoginPage.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\LoginPage.xaml.cs",
+              "RelativeToolTip": "DBapp\\Views\\LoginPage.xaml.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAQwFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:57:21.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "DBapp\\Views\\LoginPage.xaml",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\LoginPage.xaml",
+              "RelativeToolTip": "DBapp\\Views\\LoginPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-15T01:57:00.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Seat.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Models\\Seat.cs",
+              "RelativeDocumentMoniker": "DBapp\\Models\\Seat.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Models\\Seat.cs",
+              "RelativeToolTip": "DBapp\\Models\\Seat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:53:11.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Performance.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Models\\Performance.cs",
+              "RelativeDocumentMoniker": "DBapp\\Models\\Performance.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Models\\Performance.cs",
+              "RelativeToolTip": "DBapp\\Models\\Performance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:53:11.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "User.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Models\\User.cs",
+              "RelativeDocumentMoniker": "DBapp\\Models\\User.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Models\\User.cs",
+              "RelativeToolTip": "DBapp\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:47:40.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Models\\UserRole.cs",
+              "RelativeDocumentMoniker": "DBapp\\Models\\UserRole.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Models\\UserRole.cs",
+              "RelativeToolTip": "DBapp\\Models\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:48:09.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "CountToVisibilityConverter.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Converters\\CountToVisibilityConverter.cs",
+              "RelativeDocumentMoniker": "DBapp\\Converters\\CountToVisibilityConverter.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Converters\\CountToVisibilityConverter.cs",
+              "RelativeToolTip": "DBapp\\Converters\\CountToVisibilityConverter.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:02:27.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "StatusToColorConverter.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Converters\\StatusToColorConverter.cs",
+              "RelativeDocumentMoniker": "DBapp\\Converters\\StatusToColorConverter.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Converters\\StatusToColorConverter.cs",
+              "RelativeToolTip": "DBapp\\Converters\\StatusToColorConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:01:44.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "BookingPage.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\BookingPage.xaml.cs",
+              "RelativeDocumentMoniker": "DBapp\\Views\\BookingPage.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\DBapp\\DBapp\\Views\\BookingPage.xaml.cs",
+              "RelativeToolTip": "DBapp\\Views\\BookingPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T00:59:57.722Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

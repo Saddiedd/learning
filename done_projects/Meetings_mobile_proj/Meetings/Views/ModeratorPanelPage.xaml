@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage x:Class="Meetings.Views.ModeratorPanelPage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:converters="clr-namespace:Meetings.Converters"
+             Title="Панель модератора">
+
+    <ContentPage.Resources>
+        <converters:BoolToVisibleConverter x:Key="BoolToVisibleConverter" />
+        <converters:InverseBoolConverter x:Key="InverseBoolConverter" />
+        <converters:BlockStatusConverter x:Key="BlockStatusConverter" />
+    </ContentPage.Resources>
+
+    <Grid RowDefinitions="Auto,*" Padding="16">
+
+        <!-- КНОПКИ ВЫБОРА ВКЛАДОК -->
+        <Grid Grid.Row="0" ColumnDefinitions="*,*,*" ColumnSpacing="8" Margin="0,0,0,16">
+            <Button Grid.Column="0"
+                    Text="📋 Заявки"
+                    Command="{Binding TabRequestsCommand}"
+                    BackgroundColor="{Binding SelectedTab, Converter={StaticResource TabButtonColorConverter}, ConverterParameter=0}" />
+            <Button Grid.Column="1"
+                    Text="⚠️ Жалобы"
+                    Command="{Binding TabComplaintsCommand}"
+                    BackgroundColor="{Binding SelectedTab, Converter={StaticResource TabButtonColorConverter}, ConverterParameter=1}" />
+            <Button Grid.Column="2"
+                    Text="👥 Пользователи"
+                    Command="{Binding TabUsersCommand}"
+                    BackgroundColor="{Binding SelectedTab, Converter={StaticResource TabButtonColorConverter}, ConverterParameter=2}" />
+        </Grid>
+
+        <!-- СОДЕРЖИМОЕ ВКЛАДОК -->
+        <Grid Grid.Row="1">
+
+            <!-- ВКЛАДКА 1: ЗАЯВКИ -->
+            <VerticalStackLayout IsVisible="{Binding SelectedTab, Converter={StaticResource IntToVisibleConverter}, ConverterParameter=0}">
+                <!-- Заголовок с количеством заявок -->
+                <Label Text="{Binding PendingRequestsWithUser.Count, StringFormat='Заявок на изменение: {0}'}"
+           FontSize="14"
+           TextColor="Gray"
+           Margin="0,0,0,8"
+           HorizontalOptions="Start" />
+
+                <CollectionView ItemsSource="{Binding PendingRequestsWithUser}">
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <Frame CornerRadius="12" Padding="12" Margin="0,8" HasShadow="True"
+                       BackgroundColor="{Binding Request.Status, Converter={StaticResource RequestStatusColorConverter}}">
+                                <VerticalStackLayout Spacing="10">
+                                    <!-- Информация о пользователе -->
+                                    <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                                        <VerticalStackLayout Grid.Column="0" Spacing="2">
+                                            <Label Text="Пользователь:"
+                                       FontSize="11"
+                                       TextColor="Gray" />
+                                            <Label Text="{Binding UserEmail}"
+                                       FontSize="14"
+                                       FontAttributes="Bold"
+                                       TextColor="DodgerBlue" />
+                                            <Label Text="{Binding UserName}"
+                                       FontSize="12"
+                                       TextColor="DarkBlue" />
+                                        </VerticalStackLayout>
+
+                                        <VerticalStackLayout Grid.Column="1" Spacing="2">
+                                            <Label Text="Дата заявки:"
+                                       FontSize="11"
+                                       TextColor="Gray" />
+                                            <Label Text="{Binding Request.RequestedAt, StringFormat='{0:dd.MM.yyyy HH:mm}'}"
+                                       FontSize="12"
+                                       TextColor="Gray" />
+                                        </VerticalStackLayout>
+                                    </Grid>
+
+                                    <!-- Информация об изменении -->
+                                    <Grid ColumnDefinitions="*,*,*" ColumnSpacing="10">
+                                        <VerticalStackLayout Grid.Column="0" Spacing="2">
+                                            <Label Text="Поле:"
+                                       FontSize="11"
+                                       TextColor="Gray" />
+                                            <Label Text="{Binding Request.FieldName}"
+                                       FontSize="14"
+                                       FontAttributes="Bold" />
+                                        </VerticalStackLayout>
+
+                                        <VerticalStackLayout Grid.Column="1" Spacing="2">
+                                            <Label Text="Было:"
+                                       FontSize="11"
+                                       TextColor="Gray" />
+                                            <Label Text="{Binding Request.OldValue}"
+                                       FontSize="13"
+                                       TextColor="Red" />
+                                        </VerticalStackLayout>
+
+                                        <VerticalStackLayout Grid.Column="2" Spacing="2">
+                                            <Label Text="Стало:"
+                                       FontSize="11"
+                                       TextColor="Gray" />
+                                            <Label Text="{Binding Request.NewValue}"
+                                       FontSize="13"
+                                       TextColor="Green" />
+                                        </VerticalStackLayout>
+                                    </Grid>
+
+                                    <!-- Кнопки действий -->
+                                    <Grid ColumnDefinitions="*,*" ColumnSpacing="8">
+                                        <Button Grid.Column="0"
+                                    Text="✅ Одобрить"
+                                    Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.ApproveRequestCommand}"
+                                    CommandParameter="{Binding Request.ID}"
+                                    BackgroundColor="Green"
+                                    TextColor="White"
+                                    FontSize="12"
+                                    Padding="8,6" />
+
+                                        <Button Grid.Column="1"
+                                    Text="❌ Отклонить"
+                                    Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.RejectRequestCommand}"
+                                    CommandParameter="{Binding Request.ID}"
+                                    BackgroundColor="Red"
+                                    TextColor="White"
+                                    FontSize="12"
+                                    Padding="8,6" />
+                                    </Grid>
+
+                                    <!-- Статус -->
+                                    <Label Text="{Binding Request.Status, StringFormat='Статус: {0}'}"
+                               FontSize="11"
+                               TextColor="Gray"
+                               HorizontalOptions="Center" />
+                                </VerticalStackLayout>
+                            </Frame>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+
+                <!-- Сообщение если нет заявок -->
+                <VerticalStackLayout HorizontalOptions="Center"
+                         VerticalOptions="Center"
+                         Spacing="16"
+                         IsVisible="{Binding PendingRequestsWithUser.Count, Converter={StaticResource GreaterThanZeroConverter}, ConverterParameter=Inverse}">
+                    <Label Text="✅"
+               FontSize="48"
+               HorizontalOptions="Center" />
+                    <Label Text="Нет заявок на изменение"
+               FontSize="18"
+               FontAttributes="Bold"
+               HorizontalOptions="Center" />
+                    <Label Text="Все заявки рассмотрены"
+               FontSize="14"
+               TextColor="Gray"
+               HorizontalOptions="Center" />
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <!-- ВКЛАДКА 2: ЖАЛОБЫ -->
+            <VerticalStackLayout IsVisible="{Binding SelectedTab, Converter={StaticResource IntToVisibleConverter}, ConverterParameter=1}">
+                <!-- Информация о количестве жалоб -->
+                <Label Text="{Binding OpenComplaints.Count, StringFormat='Открытых жалоб: {0}'}"
+           FontSize="14"
+           TextColor="Gray"
+           Margin="0,0,0,8"
+           HorizontalOptions="Start" />
+
+                <CollectionView ItemsSource="{Binding OpenComplaints}">
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <Frame CornerRadius="12" Padding="12" Margin="0,8" HasShadow="True"
+                       BackgroundColor="{Binding Status, Converter={StaticResource ComplaintStatusColorConverter}}">
+                                <VerticalStackLayout Spacing="8">
+                                    <!-- Заголовок с ID жалобы -->
+                                    <Label Text="{Binding ID, StringFormat='Жалоба #{0}'}"
+                               FontAttributes="Bold"
+                               FontSize="16" />
+
+                                    <!-- Информация о жалобе -->
+                                    <Grid ColumnDefinitions="*,*" ColumnSpacing="12">
+                                        <VerticalStackLayout Grid.Column="0" Spacing="4">
+                                            <Label Text="{Binding Reason, StringFormat='Причина: {0}'}"
+                                       FontSize="14" />
+                                            <Label Text="{Binding CreatedAt, StringFormat='Дата: {0:dd.MM.yyyy HH:mm}'}"
+                                       FontSize="12"
+                                       TextColor="Gray" />
+                                        </VerticalStackLayout>
+
+                                        <VerticalStackLayout Grid.Column="1" Spacing="4">
+                                            <Label Text="{Binding ComplaintFromUserID, StringFormat='От: ID {0}'}"
+                                       FontSize="12"
+                                       TextColor="Blue" />
+                                            <Label Text="{Binding ComplaintAboutUserID, StringFormat='На: ID {0}'}"
+                                       FontSize="12"
+                                       TextColor="Red" />
+                                        </VerticalStackLayout>
+                                    </Grid>
+
+                                    <!-- Кнопки действий -->
+                                    <Grid ColumnDefinitions="*,*,*" ColumnSpacing="8">
+                                        <!-- Кнопка предупреждения -->
+                                        <Button Grid.Column="0"
+                                    Text="⚠️ Предупредить"
+                                    Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.GiveWarningCommand}"
+                                    CommandParameter="{Binding ComplaintAboutUserID}"
+                                    BackgroundColor="Orange"
+                                    TextColor="White"
+                                    FontSize="12" />
+
+                                        <!-- Кнопка блокировки -->
+                                        <Button Grid.Column="1"
+                                    Text="🚫 Блокировать"
+                                    Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.BlockUserCommand}"
+                                    CommandParameter="{Binding ComplaintAboutUserID}"
+                                    BackgroundColor="Red"
+                                    TextColor="White"
+                                    FontSize="12" />
+
+                                        <!-- Кнопка рассмотрения жалобы -->
+                                        <Button Grid.Column="2"
+                                    Text="📋 Рассмотреть"
+                                    Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.ResolveComplaintCommand}"
+                                    CommandParameter="{Binding ID}"
+                                    BackgroundColor="DodgerBlue"
+                                    TextColor="White"
+                                    FontSize="12" />
+                                    </Grid>
+
+                                    <!-- Дополнительная информация -->
+                                    <Label Text="Нажмите 'Рассмотреть' для выбора действия"
+                               FontSize="10"
+                               TextColor="Gray"
+                               HorizontalOptions="Center" />
+                                </VerticalStackLayout>
+                            </Frame>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+
+                <!-- Сообщение если нет жалоб -->
+                <VerticalStackLayout HorizontalOptions="Center"
+                         VerticalOptions="Center"
+                         Spacing="16"
+                         IsVisible="{Binding OpenComplaints.Count, Converter={StaticResource GreaterThanZeroConverter}, ConverterParameter=Inverse}">
+                    <Label Text="✅"
+               FontSize="48"
+               HorizontalOptions="Center" />
+                    <Label Text="Нет открытых жалоб"
+               FontSize="18"
+               FontAttributes="Bold"
+               HorizontalOptions="Center" />
+                    <Label Text="Все жалобы рассмотрены"
+               FontSize="14"
+               TextColor="Gray"
+               HorizontalOptions="Center" />
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+            <!-- ВКЛАДКА 3: ПОЛЬЗОВАТЕЛИ -->
+            <VerticalStackLayout IsVisible="{Binding SelectedTab, Converter={StaticResource IntToVisibleConverter}, ConverterParameter=2}"
+                                 Spacing="16">
+
+                <!-- ПОИСК ПОЛЬЗОВАТЕЛЯ ПО EMAIL -->
+                <Frame CornerRadius="12" Padding="12" HasShadow="True">
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="🔍 Поиск пользователя по email"
+                               FontAttributes="Bold"
+                               FontSize="14" />
+
+                        <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                            <Entry Grid.Column="0"
+                                   Placeholder="Введите email пользователя..."
+                                   Text="{Binding SearchEmail}"
+                                   FontSize="14"
+                                   Completed="OnSearchEntryCompleted"/>
+                            
+                            <Button Grid.Column="1"
+                                    Text="Найти"
+                                    Command="{Binding SearchUserCommand}"
+                                    BackgroundColor="DodgerBlue"
+                                    TextColor="White"
+                                    Padding="12,8" />
+                        </Grid>
+
+                        <!-- ОЧИСТКА ПОИСКА -->
+                        <Button Text="Очистить поиск"
+                                Command="{Binding ClearSearchCommand}"
+                                BackgroundColor="LightGray"
+                                TextColor="Black"
+                                IsVisible="{Binding IsUserFound}"
+                                HorizontalOptions="Start" />
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- НАЙДЕННЫЙ ПОЛЬЗОВАТЕЛЬ -->
+                <VerticalStackLayout IsVisible="{Binding IsUserFound}"
+                                     Spacing="8">
+
+                    <Frame CornerRadius="12" Padding="16" HasShadow="True"
+                           BackgroundColor="Black">
+                        <VerticalStackLayout Spacing="12">
+                            <Label Text="Найденный пользователь:"
+                                   FontAttributes="Bold"
+                                   FontSize="16"
+                                   TextColor="DodgerBlue" />
+
+                            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+                                <VerticalStackLayout Grid.Column="0" Spacing="6">
+                                    <Label Text="{Binding SearchedUser.Name}"
+                                           FontSize="18"
+                                           FontAttributes="Bold" />
+                                    <Label Text="{Binding SearchedUser.Email}"
+                                           FontSize="14"
+                                           TextColor="Gray" />
+                                    <Label Text="{Binding SearchedUser.Role, StringFormat='Роль: {0}'}"
+                                           FontSize="12" />
+                                    <Label Text="{Binding SearchedUser.Age, StringFormat='Возраст: {0}'}"
+                                           FontSize="12" />
+                                    <Label Text="{Binding SearchedUser.Gender, StringFormat='Пол: {0}'}"
+                                           FontSize="12" />
+                                    <Label Text="{Binding SearchedUser.IsBlocked, StringFormat='Заблокирован: {0}'}"
+                                           FontSize="12"
+                                           TextColor="{Binding SearchedUser.IsBlocked, Converter={StaticResource BoolToColorConverter}, ConverterParameter=true}" />
+                                </VerticalStackLayout>
+
+                                <!-- КНОПКИ ДЕЙСТВИЙ ДЛЯ НАЙДЕННОГО ПОЛЬЗОВАТЕЛЯ -->
+                                <VerticalStackLayout Grid.Column="1"
+                                                     Spacing="8"
+                                                     VerticalOptions="Center">
+
+                                    <!-- КНОПКА ЧАТА -->
+                                    <Button Text="💬 Чат"
+                                            Command="{Binding StartChatWithSearchedUserCommand}"
+                                            CommandParameter="{Binding SearchedUser.ID}"
+                                            BackgroundColor="Green"
+                                            TextColor="White"
+                                            Padding="12,8"
+                                            FontSize="12" />
+
+                                    <!-- КНОПКА ПРОСМОТРА ПРОФИЛЯ -->
+                                    <Button Text="👤 Профиль"
+                                            Command="{Binding ViewUserProfileCommand}"
+                                            CommandParameter="{Binding SearchedUser.ID}"
+                                            BackgroundColor="DodgerBlue"
+                                            TextColor="White"
+                                            Padding="12,8"
+                                            FontSize="12" />
+
+                                    <!-- КНОПКА БЛОКИРОВКИ/РАЗБЛОКИРОВКИ -->
+                                    <!-- В блоке найденного пользователя -->
+                                    <Button Text="{Binding SearchedUser.IsBlocked, Converter={StaticResource BlockStatusConverter}}"
+                                            Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.BlockOrUnblockCommand}"
+                                            CommandParameter="{Binding SearchedUser.ID}"
+                                            BackgroundColor="{Binding SearchedUser.IsBlocked, Converter={StaticResource BoolToColorConverter}, ConverterParameter=false}"
+                                            TextColor="White"
+                                            Padding="12,8"
+                                            FontSize="12" />
+
+                                    <!-- КНОПКА ПРЕДУПРЕЖДЕНИЯ -->
+                                    <Button Text="⚠️ Предупредить"
+                                            Command="{Binding GiveWarningCommand}"
+                                            CommandParameter="{Binding SearchedUser.ID}"
+                                            BackgroundColor="Orange"
+                                            TextColor="White"
+                                            Padding="12,8"
+                                            FontSize="12" />
+                                </VerticalStackLayout>
+                            </Grid>
+                        </VerticalStackLayout>
+                    </Frame>
+                </VerticalStackLayout>
+
+                <!-- ВСЕ ПОЛЬЗОВАТЕЛИ (показывается когда нет поиска) -->
+                <VerticalStackLayout IsVisible="{Binding IsUserFound, Converter={StaticResource InverseBoolConverter}}">
+                    <Label Text="Все пользователи:"
+                           FontAttributes="Bold"
+                           FontSize="16"
+                           Margin="0,0,0,8" />
+
+                    <CollectionView ItemsSource="{Binding AllUsers}">
+                        <CollectionView.ItemTemplate>
+                            <DataTemplate>
+                                <Frame CornerRadius="12" Padding="12" Margin="0,8" HasShadow="True">
+                                    <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="8">
+                                        <VerticalStackLayout Grid.Column="0">
+                                            <Label Text="{Binding Name}"
+                                                   FontAttributes="Bold" />
+                                            <Label Text="{Binding Email}"
+                                                   FontSize="12"
+                                                   TextColor="Gray" />
+                                            <Label Text="{Binding Age, StringFormat='Возраст: {0}'}"
+                                                   FontSize="11"
+                                                   TextColor="Gray" />
+                                        </VerticalStackLayout>
+
+                                        <!-- КНОПКА ЧАТА -->
+                                        <Button Grid.Column="1"
+                                                Text="💬"
+                                                Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.StartChatWithUserCommand}"
+                                                CommandParameter="{Binding ID}"
+                                                BackgroundColor="Green"
+                                                TextColor="White"
+                                                WidthRequest="40"
+                                                HeightRequest="40"
+                                                CornerRadius="20"
+                                                FontSize="14"
+                                                VerticalOptions="Center" />
+
+                                        <!-- КНОПКА БЛОКИРОВКИ -->
+                                        <Button Text="{Binding IsBlocked, Converter={StaticResource BlockStatusConverter}}"
+                                                Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.BlockOrUnblockCommand}"
+                                                CommandParameter="{Binding ID}"
+                                                BackgroundColor="{Binding IsBlocked, Converter={StaticResource BoolToColorConverter}, ConverterParameter=false}"
+                                                TextColor="White"
+                                                Padding="12,8"
+                                                FontSize="12"
+                                                VerticalOptions="Center" />
+                                    </Grid>
+                                </Frame>
+                            </DataTemplate>
+                        </CollectionView.ItemTemplate>
+                    </CollectionView>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+        </Grid>
+    </Grid>
+</ContentPage>

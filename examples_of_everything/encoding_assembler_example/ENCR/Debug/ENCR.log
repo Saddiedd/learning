@@ -1,0 +1,3 @@
+﻿  ENCR.cpp
+S:\Programming\repos\ENCR\ENCR\ENCR.cpp(92,1): warning C4715: inputHexBytesToCharArray: значение возвращается не при всех путях выполнения
+  ENCR.vcxproj -> S:\Programming\repos\ENCR\Debug\ENCR.exe

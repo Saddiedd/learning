@@ -1,0 +1,32 @@
+﻿<?xml version = "1.0" encoding = "UTF-8" ?>
+<Application
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Meetings.Converters"
+    x:Class="Meetings.App">
+    <Application.Resources>
+        <ResourceDictionary>
+            <!-- СТАРЫЕ CONVERTERS -->
+            <local:StringToBoolConverter x:Key="StringToBoolConverter"/>
+            <local:InverseBoolConverter x:Key="InverseBoolConverter"/>
+            <local:StringEqualsConverter x:Key="StringEqualsConverter"/>
+
+            <!-- НОВЫЕ CONVERTERS ДЛЯ МОДЕРАТОРА -->
+            <local:TabButtonColorConverter x:Key="TabButtonColorConverter" />
+            <local:IntToVisibleConverter x:Key="IntToVisibleConverter" />
+            <local:BoolToVisibleConverter x:Key="BoolToVisibleConverter" />
+            <local:StatusColorConverter x:Key="StatusColorConverter" />
+            <local:GreaterThanZeroConverter x:Key="GreaterThanZeroConverter" />
+            <local:DateTimeConverter x:Key="DateTimeConverter" />
+            <local:BlockStatusConverter x:Key="BlockStatusConverter" />
+            <local:StringNotEmptyConverter x:Key="StringNotEmptyConverter" />
+            
+
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Resources/Styles/Colors.xaml" />
+                <ResourceDictionary Source="Resources/Styles/Styles.xaml" />
+                
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

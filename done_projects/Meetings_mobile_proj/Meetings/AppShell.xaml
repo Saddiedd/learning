@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell 
+    x:Class="Meetings.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Meetings.Views"
+    Title="Meetings">
+    
+    <ShellContent 
+        x:Name="logintab"
+        Title="Login" 
+        Route="loginpage"
+        ContentTemplate="{DataTemplate local:LoginPage}" 
+    IsVisible="True"/>
+    <ShellContent 
+        x:Name="mainPageShell"
+    Title="Рекомендации" 
+    Route="mainpage"
+    ContentTemplate="{DataTemplate local:MainPage}" 
+        IsVisible="False"/>
+    <ShellContent 
+        x:Name="matchesShell"
+    Title="Симпатии"
+    ContentTemplate="{DataTemplate local:MatchesPage}" 
+        IsVisible="False"/>
+    <ShellContent 
+        x:Name="chatslistShell"
+    Title="Чаты" 
+    
+    ContentTemplate="{DataTemplate local:ChatsListPage}" 
+        IsVisible="False"/>
+    <ShellContent
+        x:Name="searchShell"
+    Title="Поиск" 
+    
+    ContentTemplate="{DataTemplate local:SearchPage}"
+        IsVisible="False"/>
+    <ShellContent
+    x:Name="moderatorShell"
+    Title="Модератор" 
+    Route="moderatorpanel"
+    ContentTemplate="{DataTemplate local:ModeratorPanelPage}"
+    IsVisible="False"/>
+    <ShellContent
+    x:Name="adminShell"
+    Title="Администратор" 
+    Route="adminpage"
+    ContentTemplate="{DataTemplate local:AdminPanelPage}"
+    IsVisible="False"/>
+    <ShellContent 
+        x:Name="profileviewShell"
+    Title="Профиль" 
+    
+    ContentTemplate="{DataTemplate local:ProfileViewPage}" 
+        IsVisible="False"/>
+
+    
+    
+
+</Shell>

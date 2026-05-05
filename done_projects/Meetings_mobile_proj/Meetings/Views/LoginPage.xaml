@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage x:Class="Meetings.Views.LoginPage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             Title="Вход">
+
+    <ContentPage.Content>
+        <Grid Padding="24" RowDefinitions="Auto,*,Auto">
+
+            <!-- Заголовок -->
+            <VerticalStackLayout Grid.Row="0" Spacing="8">
+                <Label Text="Добро пожаловать"
+                       FontSize="24"
+                       HorizontalOptions="Center" />
+                <Label Text="Войдите в свой аккаунт"
+                       FontSize="14"
+                       HorizontalOptions="Center"
+                       TextColor="Gray" />
+            </VerticalStackLayout>
+
+            <!-- Форма -->
+            <VerticalStackLayout Grid.Row="1" Spacing="12" VerticalOptions="Center">
+                <Entry Placeholder="Телефон или Email"
+                       Text="{Binding Login}"
+                       Keyboard="Email" />
+
+                <Entry Placeholder="Пароль"
+                       Text="{Binding Password}"
+                       IsPassword="True" />
+
+                <Label Text="{Binding ErrorMessage}"
+                       TextColor="Red"
+                       FontSize="12"
+                       IsVisible="{Binding ErrorMessage, Converter={StaticResource StringNotEmptyConverter}}" />
+
+                <Button Text="Войти"
+                        Command="{Binding LoginCommand}"
+                        IsEnabled="{Binding IsBusy, Converter={StaticResource InverseBoolConverter}}" />
+
+                <ActivityIndicator IsRunning="{Binding IsBusy}"
+                                   IsVisible="{Binding IsBusy}" />
+
+                <Button Text="Нет аккаунта? Регистрация"
+                        Command="{Binding GoToRegisterCommand}"
+                        BackgroundColor="Transparent"
+                        TextColor="DodgerBlue" />
+            </VerticalStackLayout>
+
+        </Grid>
+    </ContentPage.Content>
+</ContentPage>

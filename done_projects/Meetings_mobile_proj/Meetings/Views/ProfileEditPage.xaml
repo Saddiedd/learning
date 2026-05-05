@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage x:Class="Meetings.Views.ProfileEditPage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             Title="Редактирование профиля">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="12">
+
+            <!-- Фото профиля -->
+            <Label Text="Фото профиля:"
+                   FontAttributes="Bold" />
+            <Frame CornerRadius="12"
+                   HasShadow="True"
+                   HorizontalOptions="Center"
+                   Padding="0"
+                   BorderColor="LightGray">
+                <Image Source="{Binding PhotoPath}"
+                       Aspect="AspectFill"
+                       WidthRequest="150"
+                       HeightRequest="150" />
+            </Frame>
+            <Button Text="Загрузить фото"
+                    Command="{Binding PickPhotoCommand}"
+                    BackgroundColor="LightGray" />
+
+            <!-- Имя -->
+            <Label Text="Имя:"
+                   FontAttributes="Bold"
+                   Margin="0,12,0,0" />
+            <Entry Placeholder="Ваше имя"
+                   Text="{Binding Name}" />
+
+            <!-- Возраст -->
+            <Label Text="Возраст:"
+                   FontAttributes="Bold"
+                   Margin="0,12,0,0" />
+            <Picker ItemsSource="{Binding Ages}"
+                    SelectedItem="{Binding SelectedAge}"
+                    Title="Выберите возраст" />
+
+            <!-- Пол -->
+            <Label Text="Пол:"
+                   FontAttributes="Bold"
+                   Margin="0,12,0,0" />
+            <Picker ItemsSource="{Binding Genders}"
+                    SelectedItem="{Binding SelectedGender}"
+                    Title="Выберите пол" />
+
+            <!-- Обо мне -->
+            <Label Text="Обо мне:"
+                   FontAttributes="Bold"
+                   Margin="0,12,0,0" />
+            <Editor Placeholder="Расскажите о себе..."
+                    Text="{Binding Bio}"
+                    HeightRequest="100" />
+
+            <!-- Интересы -->
+            <Label Text="Интересы:"
+                   FontAttributes="Bold"
+                   Margin="0,12,0,0" />
+
+            <CollectionView ItemsSource="{Binding Interests}"
+                            SelectionMode="Multiple"
+                            HeightRequest="200">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <StackLayout Padding="8">
+                            <CheckBox IsChecked="{Binding IsSelected}" />
+                            <Label Text="{Binding Name}"
+                                   Margin="8,0,0,0" />
+                        </StackLayout>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+            <!-- Кнопки -->
+            <StackLayout Spacing="12"
+                        Margin="0,24,0,0">
+                <Button Text="Сохранить профиль"
+                        Command="{Binding SaveCommand}"
+                        BackgroundColor="DodgerBlue"
+                        TextColor="White"
+                        IsEnabled="{Binding IsBusy, Converter={StaticResource InverseBoolConverter}}" />
+
+                <Button Text="Отмена"
+                        Command="{Binding CancelCommand}"
+                        BackgroundColor="Transparent"
+                        TextColor="Gray"
+                        BorderColor="Gray"
+                        BorderWidth="1"
+                        IsEnabled="{Binding IsBusy, Converter={StaticResource InverseBoolConverter}}" />
+            </StackLayout>
+
+            <ActivityIndicator IsRunning="{Binding IsBusy}"
+                               IsVisible="{Binding IsBusy}" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

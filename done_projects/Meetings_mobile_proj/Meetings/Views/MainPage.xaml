@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+    <ContentPage x:Class="Meetings.Views.MainPage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             Title="Карточки">
+
+    <Grid RowDefinitions="*,Auto" Padding="0">
+
+        <!-- Карточки (Grid 2 колонки) -->
+        <CollectionView Grid.Row="0"
+                ItemsSource="{Binding Users}"
+                SelectionMode="None">
+
+            <CollectionView.ItemsLayout>
+                <GridItemsLayout Orientation="Vertical"
+                         HorizontalItemSpacing="8"
+                         VerticalItemSpacing="8"
+                         Span="4" />
+            </CollectionView.ItemsLayout>
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Margin="4" CornerRadius="12" HasShadow="True" Padding="0">
+                        <Grid RowDefinitions="Auto,Auto,Auto" ColumnDefinitions="*">
+
+                            <!-- Фото (меньше, чтобы влезло в grid) -->
+                            <Image Grid.Row="0"
+                           Source="{Binding PhotoPath}"
+                           Aspect="AspectFill"
+                           HeightRequest="160" />
+
+                            <!-- Информация -->
+                            <StackLayout Grid.Row="1"
+                                 Padding="12"
+                                 BackgroundColor="White"
+                                 Spacing="2">
+                                <Label Text="{Binding Name}"
+                               FontSize="16"
+                               FontAttributes="Bold" 
+                                       TextColor=" black"/>
+                                <Label Text="{Binding Age, StringFormat='Возраст: {0}'}"
+                               FontSize="12"
+                               TextColor="Gray" />
+                            </StackLayout>
+
+                            <!-- Кнопки действий (в ряд) -->
+                            <Grid Grid.Row="2"
+                          ColumnDefinitions="*,*,*"
+                          ColumnSpacing="4"
+                          Padding="8"
+                          BackgroundColor="White"
+                          RowSpacing="0">
+
+                                <!-- Дизлайк -->
+                                <Button Grid.Column="0"
+                                Text="👎"
+                                Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.DislikeCommand}"
+                                CommandParameter="{Binding ID}"
+                                BackgroundColor="LightCoral"
+                                TextColor="White"
+                                FontSize="11"
+                                Padding="4" />
+
+                                <!-- Профиль -->
+                                <Button Grid.Column="1"
+                                Text="👁️"
+                                Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.ViewProfileCommand}"
+                                CommandParameter="{Binding ID}"
+                                BackgroundColor="DodgerBlue"
+                                TextColor="White"
+                                FontSize="11"
+                                Padding="4" />
+
+                                <!-- Лайк -->
+                                <Button Grid.Column="2"
+                                Text="❤️"
+                                Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.LikeCommand}"
+                                CommandParameter="{Binding ID}"
+                                BackgroundColor="LightGreen"
+                                TextColor="White"
+                                FontSize="11"
+                                Padding="4" />
+                            </Grid>
+
+                        </Grid>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <!-- Индикатор загрузки -->
+        <ActivityIndicator Grid.Row="0"
+                           IsRunning="{Binding IsBusy}"
+                           IsVisible="{Binding IsBusy}"
+                           VerticalOptions="Center" />
+
+        <!-- Сообщение если нет карточек -->
+        <Label Grid.Row="0"
+               Text="Нет больше карточек"
+               HorizontalTextAlignment="Center"
+               VerticalTextAlignment="Center"
+               IsVisible="{Binding IsNoMoreCards}"
+               FontSize="18" />
+
+    </Grid>
+</ContentPage>

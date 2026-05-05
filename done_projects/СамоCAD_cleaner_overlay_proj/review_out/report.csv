@@ -1,0 +1,10 @@
+file,changed_pct,small_components,status
+1.jpg,,,ERROR: cannot unpack non-iterable NoneType object
+2.jpg,,,ERROR: cannot unpack non-iterable NoneType object
+3.jpg,,,ERROR: cannot unpack non-iterable NoneType object
+4.jpg,,,ERROR: cannot unpack non-iterable NoneType object
+5.jpg,,,ERROR: cannot unpack non-iterable NoneType object
+6.jpg,,,ERROR: cannot unpack non-iterable NoneType object
+7.jpg,,,ERROR: cannot unpack non-iterable NoneType object
+8.jpg,,,ERROR: cannot unpack non-iterable NoneType object
+9.jpg,,,ERROR: cannot unpack non-iterable NoneType object

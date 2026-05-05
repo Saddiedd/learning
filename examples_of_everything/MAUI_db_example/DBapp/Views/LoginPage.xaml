@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DBapp.Views.LoginPage"
+             Title="Вход в систему">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="30" VerticalOptions="Center">
+
+            <!-- Заголовок -->
+            <Label Text="Театральная касса" 
+                   FontSize="28" 
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="{StaticResource Primary}"/>
+
+            <Label Text="Войдите в систему" 
+                   FontSize="18"
+                   HorizontalOptions="Center"
+                   TextColor="{StaticResource Secondary}"/>
+
+            <!-- Форма входа -->
+            <Frame BackgroundColor="{StaticResource Secondary}"
+                   Padding="20"
+                   CornerRadius="10">
+                <VerticalStackLayout Spacing="15">
+
+                    <!-- Имя пользователя -->
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Имя пользователя" 
+                               TextColor="White"
+                               FontSize="14"/>
+                        <Entry x:Name="UsernameEntry"
+                               Placeholder="Введите имя пользователя"
+                               TextColor="Black"
+                               BackgroundColor="White"
+                               HeightRequest="45"/>
+                    </VerticalStackLayout>
+
+                    <!-- Пароль -->
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Пароль" 
+                               TextColor="White"
+                               FontSize="14"/>
+                        <Entry x:Name="PasswordEntry"
+                               Placeholder="Введите пароль"
+                               IsPassword="True"
+                               TextColor="Black"
+                               BackgroundColor="White"
+                               HeightRequest="45"/>
+                    </VerticalStackLayout>
+
+                    <!-- Кнопка входа -->
+                    <Button x:Name="LoginButton"
+                            Text="Войти"
+                            Clicked="OnLoginClicked"
+                            BackgroundColor="{StaticResource Primary}"
+                            TextColor="White"
+                            HeightRequest="50"
+                            FontSize="16"
+                            CornerRadius="10"/>
+
+                    <!-- Сообщение об ошибке -->
+                    <Label x:Name="ErrorLabel"
+                           Text=""
+                           TextColor="#e74c3c"
+                           FontSize="14"
+                           IsVisible="False"
+                           HorizontalOptions="Center"/>
+
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Тестовые пользователи -->
+            <Frame BackgroundColor="#f8f9fa"
+                   Padding="15"
+                   CornerRadius="10"
+                   IsVisible="{Binding ShowTestUsers}">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Тестовые пользователи:" 
+                           FontSize="14"
+                           FontAttributes="Bold"
+                           HorizontalOptions="Center"/>
+
+                    <Button Text="👑 Администратор (admin/admin123)"
+                            Clicked="OnTestAdminClicked"
+                            BackgroundColor="#34495e"
+                            TextColor="White"
+                            HeightRequest="40"
+                            FontSize="12"/>
+
+                    <Button Text="👔 Менеджер (manager/manager123)"
+                            Clicked="OnTestManagerClicked"
+                            BackgroundColor="#2c3e50"
+                            TextColor="White"
+                            HeightRequest="40"
+                            FontSize="12"/>
+
+                    <Button Text="👤 Пользователь (user/user123)"
+                            Clicked="OnTestUserClicked"
+                            BackgroundColor="#7f8c8d"
+                            TextColor="White"
+                            HeightRequest="40"
+                            FontSize="12"/>
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

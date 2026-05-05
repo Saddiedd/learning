@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage x:Class="Meetings.Views.ChatPage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:converters="clr-namespace:Meetings.Converters"
+             Title="{Binding OtherUserName}">
+
+    <ContentPage.Resources>
+        <!-- Регистрируем конвертеры специально для чата -->
+        <converters:ChatMessageColorConverter x:Key="ChatMessageColorConverter" />
+        <converters:MyMessageAlignmentConverter x:Key="MyMessageAlignmentConverter" />
+        <converters:MyMessageTextColorConverter x:Key="MyMessageTextColorConverter" />
+        <converters:InverseBoolConverter x:Key="InverseBoolConverter" />
+    </ContentPage.Resources>
+
+    <Grid RowDefinitions="Auto,*,Auto" Padding="0">
+
+        <!-- Заголовок с кнопками Назад, Профиль и Удалить -->
+        <Grid Grid.Row="0"
+              ColumnDefinitions="Auto,*,Auto,Auto"
+              Padding="16,8"
+              BackgroundColor="LightGray"
+              RowSpacing="0"
+              ColumnSpacing="8">
+
+            <!-- Кнопка Назад -->
+            <Button Grid.Column="0"
+                    Text="←"
+                    Clicked="OnBackClicked"
+                    BackgroundColor="Transparent"
+                    TextColor="DodgerBlue"
+                    FontSize="20"
+                    WidthRequest="40"
+                    HeightRequest="40"
+                    VerticalOptions="Center" />
+
+            <!-- Имя собеседника -->
+            <Label Grid.Column="1"
+                   Text="{Binding OtherUserName}"
+                   FontSize="18"
+                   FontAttributes="Bold"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center" />
+
+            <!-- Кнопка Профиль -->
+            <Button Grid.Column="2"
+                    Text="👤"
+                    Clicked="OnProfileClicked"
+                    BackgroundColor="Transparent"
+                    TextColor="DodgerBlue"
+                    FontSize="16"
+                    WidthRequest="40"
+                    HeightRequest="40"
+                    VerticalOptions="Center" />
+
+            <!-- Кнопка Удалить чат -->
+            <Button Grid.Column="3"
+                    Text="🗑"
+                    Clicked="OnDeleteChatClicked"
+                    BackgroundColor="Transparent"
+                    TextColor="Red"
+                    FontSize="16"
+                    WidthRequest="40"
+                    HeightRequest="40"
+                    VerticalOptions="Center" />
+        </Grid>
+
+        <!-- Список сообщений -->
+        <CollectionView Grid.Row="1"
+                        ItemsSource="{Binding Messages}"
+                        SelectionMode="None"
+                        VerticalScrollBarVisibility="Always">
+
+            <CollectionView.EmptyView>
+                <Label Text="Начните общение!"
+                       FontSize="16"
+                       TextColor="Gray"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center" />
+            </CollectionView.EmptyView>
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <StackLayout Padding="8,4">
+
+                        <!-- Контейнер сообщения с выравниванием -->
+                        <Frame CornerRadius="12"
+                               Padding="12"
+                               HasShadow="False"
+                               BackgroundColor="{Binding IsMyMessage, 
+                                        Converter={StaticResource ChatMessageColorConverter}}"
+                               HorizontalOptions="{Binding IsMyMessage,
+                                        Converter={StaticResource MyMessageAlignmentConverter}}"
+                               MaximumWidthRequest="280">
+
+                            <Label Text="{Binding MessageText}"
+                                   FontSize="14"
+                                   TextColor="{Binding IsMyMessage,
+                                            Converter={StaticResource MyMessageTextColorConverter}}"
+                                   LineBreakMode="WordWrap" />
+                        </Frame>
+
+                        <!-- Время сообщения -->
+                        <Label Text="{Binding SentAt, StringFormat='{0:HH:mm}'}"
+                               FontSize="10"
+                               TextColor="Gray"
+                               HorizontalOptions="{Binding IsMyMessage,
+                                        Converter={StaticResource MyMessageAlignmentConverter}}"
+                               Margin="0,2,0,0" />
+                    </StackLayout>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <!-- Поле ввода -->
+        <Grid Grid.Row="2"
+              ColumnDefinitions="*,Auto"
+              Padding="8"
+              ColumnSpacing="8"
+              BackgroundColor="White"
+              HeightRequest="60">
+
+            <Entry Grid.Column="0"
+                   Placeholder="Введите сообщение..."
+                   Text="{Binding MessageText}"
+                   FontSize="14"
+                   ReturnCommand="{Binding SendMessageCommand}"
+                   BackgroundColor="WhiteSmoke"
+                   ClearButtonVisibility="WhileEditing" />
+
+            <Button Grid.Column="1"
+                    Text="➤"
+                    Command="{Binding SendMessageCommand}"
+                    BackgroundColor="DodgerBlue"
+                    TextColor="White"
+                    CornerRadius="20"
+                    WidthRequest="40"
+                    HeightRequest="40"
+                    FontSize="16" />
+        </Grid>
+
+    </Grid>
+</ContentPage>

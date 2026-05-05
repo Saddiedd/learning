@@ -1,0 +1,174 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DBapp.Views.AddPerformancePage"
+             Title="Добавить представление">
+    
+    <ScrollView>
+        <VerticalStackLayout Spacing="15" Padding="20">
+            
+            <!-- Заголовок -->
+            <Label Text="Добавить новое представление" 
+                   FontSize="20" 
+                   FontAttributes="Bold"
+                   TextColor="{StaticResource Primary}"
+                   HorizontalOptions="Center"/>
+            
+            <!-- Форма -->
+            <Frame BackgroundColor="{StaticResource Secondary}"
+                   Padding="20"
+                   CornerRadius="10">
+                <VerticalStackLayout Spacing="15">
+                    
+                    <!-- Название -->
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Название спектакля *" 
+                               TextColor="White"
+                               FontSize="14"/>
+                        <Entry x:Name="TitleEntry"
+                               Placeholder="Введите название"
+                               TextColor="Black"
+                               BackgroundColor="White"
+                               HeightRequest="45"/>
+                    </VerticalStackLayout>
+                    
+                    <!-- Жанр -->
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Жанр *" 
+                               TextColor="White"
+                               FontSize="14"/>
+                        <Picker x:Name="GenrePicker"
+                                Title="Выберите жанр"
+                                BackgroundColor="White"
+                                HeightRequest="45">
+                            <Picker.Items>
+                                <x:String>Драма</x:String>
+                                <x:String>Комедия</x:String>
+                                <x:String>Трагедия</x:String>
+                                <x:String>Балет</x:String>
+                                <x:String>Опера</x:String>
+                                <x:String>Мюзикл</x:String>
+                            </Picker.Items>
+                        </Picker>
+                    </VerticalStackLayout>
+                    
+                    <!-- Описание -->
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Описание" 
+                               TextColor="White"
+                               FontSize="14"/>
+                        <Editor x:Name="DescriptionEditor"
+                                Placeholder="Описание спектакля..."
+                                TextColor="Black"
+                                BackgroundColor="White"
+                                HeightRequest="80"
+                                AutoSize="TextChanges"/>
+                    </VerticalStackLayout>
+                    
+                    <!-- Дата и время -->
+                    <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                        <VerticalStackLayout Grid.Column="0" Spacing="5">
+                            <Label Text="Дата представления *" 
+                                   TextColor="White"
+                                   FontSize="14"/>
+                            <DatePicker x:Name="DatePicker"
+                                        BackgroundColor="White"
+                                        HeightRequest="45"/>
+                        </VerticalStackLayout>
+                        
+                        <VerticalStackLayout Grid.Column="1" Spacing="5">
+                            <Label Text="Время *" 
+                                   TextColor="White"
+                                   FontSize="14"/>
+                            <TimePicker x:Name="TimePicker"
+                                        BackgroundColor="White"
+                                        HeightRequest="45"/>
+                        </VerticalStackLayout>
+                    </Grid>
+                    
+                    <!-- Длительность и цена -->
+                    <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                        <VerticalStackLayout Grid.Column="0" Spacing="5">
+                            <Label Text="Длительность (мин) *" 
+                                   TextColor="White"
+                                   FontSize="14"/>
+                            <Entry x:Name="DurationEntry"
+                                   Placeholder="120"
+                                   Keyboard="Numeric"
+                                   TextColor="Black"
+                                   BackgroundColor="White"
+                                   HeightRequest="45"/>
+                        </VerticalStackLayout>
+                        
+                        <VerticalStackLayout Grid.Column="1" Spacing="5">
+                            <Label Text="Цена билета *" 
+                                   TextColor="White"
+                                   FontSize="14"/>
+                            <Entry x:Name="PriceEntry"
+                                   Placeholder="1500"
+                                   Keyboard="Numeric"
+                                   TextColor="Black"
+                                   BackgroundColor="White"
+                                   HeightRequest="45"/>
+                        </VerticalStackLayout>
+                    </Grid>
+                    
+                    <!-- Количество мест -->
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Количество мест в зале *" 
+                               TextColor="White"
+                               FontSize="14"/>
+                        <Entry x:Name="SeatsEntry"
+                               Placeholder="100"
+                               Keyboard="Numeric"
+                               TextColor="Black"
+                               BackgroundColor="White"
+                               HeightRequest="45"/>
+                    </VerticalStackLayout>
+                    
+                    <!-- URL изображения -->
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="URL постера (опционально)" 
+                               TextColor="White"
+                               FontSize="14"/>
+                        <Entry x:Name="ImageUrlEntry"
+                               Placeholder="https://example.com/poster.jpg"
+                               Keyboard="Url"
+                               TextColor="Black"
+                               BackgroundColor="White"
+                               HeightRequest="45"/>
+                    </VerticalStackLayout>
+                    
+                </VerticalStackLayout>
+            </Frame>
+            
+            <!-- Кнопки -->
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                <Button Grid.Column="0"
+                        Text="❌ Отмена"
+                        x:Name="CancelButton"
+                        BackgroundColor="{StaticResource Tertiary}"
+                        TextColor="White"
+                        HeightRequest="50"
+                        FontSize="16"/>
+                
+                <Button Grid.Column="1"
+                        Text="✅ Сохранить"
+                        x:Name="SaveButton"
+                        BackgroundColor="{StaticResource Primary}"
+                        TextColor="White"
+                        HeightRequest="50"
+                        FontSize="16"/>
+            </Grid>
+            
+            <!-- Сообщение об ошибке -->
+            <Label x:Name="ErrorLabel"
+                   Text=""
+                   TextColor="#e74c3c"
+                   FontSize="14"
+                   IsVisible="False"
+                   HorizontalOptions="Center"/>
+            
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "S:\\Programming\\repos\\WheatherApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{79273752-0CC3-478F-AAD6-9B53E0CB3F92}|WheatherApi\\WheatherApi.csproj|s:\\programming\\repos\\wheatherapi\\wheatherapi\\weather.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79273752-0CC3-478F-AAD6-9B53E0CB3F92}|WheatherApi\\WheatherApi.csproj|solutionrelative:wheatherapi\\weather.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79273752-0CC3-478F-AAD6-9B53E0CB3F92}|WheatherApi\\WheatherApi.csproj|s:\\programming\\repos\\wheatherapi\\wheatherapi\\weatherapi.com.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79273752-0CC3-478F-AAD6-9B53E0CB3F92}|WheatherApi\\WheatherApi.csproj|solutionrelative:wheatherapi\\weatherapi.com.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79273752-0CC3-478F-AAD6-9B53E0CB3F92}|WheatherApi\\WheatherApi.csproj|s:\\programming\\repos\\wheatherapi\\wheatherapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79273752-0CC3-478F-AAD6-9B53E0CB3F92}|WheatherApi\\WheatherApi.csproj|solutionrelative:wheatherapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "weatherapi.com.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\WheatherApi\\WheatherApi\\weatherapi.com.cs",
+              "RelativeDocumentMoniker": "WheatherApi\\weatherapi.com.cs",
+              "ToolTip": "S:\\Programming\\repos\\WheatherApi\\WheatherApi\\weatherapi.com.cs",
+              "RelativeToolTip": "WheatherApi\\weatherapi.com.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowNAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T22:54:21.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Weather.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\WheatherApi\\WheatherApi\\Weather.cs",
+              "RelativeDocumentMoniker": "WheatherApi\\Weather.cs",
+              "ToolTip": "S:\\Programming\\repos\\WheatherApi\\WheatherApi\\Weather.cs",
+              "RelativeToolTip": "WheatherApi\\Weather.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T23:43:52.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\WheatherApi\\WheatherApi\\Program.cs",
+              "RelativeDocumentMoniker": "WheatherApi\\Program.cs",
+              "ToolTip": "S:\\Programming\\repos\\WheatherApi\\WheatherApi\\Program.cs",
+              "RelativeToolTip": "WheatherApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T22:49:14.699Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

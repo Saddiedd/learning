@@ -1,0 +1,176 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DBapp.Views.EditPerformancePage"
+             xmlns:viewmodels="clr-namespace:DBapp.ViewModels"
+             Title="Редактировать представление">
+
+    <ContentPage.BindingContext>
+        <viewmodels:EditPerformanceViewModel />
+    </ContentPage.BindingContext>
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="15" Padding="20">
+
+            <!-- Заголовок -->
+            <Label Text="Редактировать представление" 
+                   FontSize="20" 
+                   FontAttributes="Bold"
+                   TextColor="{StaticResource Primary}"
+                   HorizontalOptions="Center"/>
+
+            <!-- Форма -->
+            <Frame BackgroundColor="{StaticResource Secondary}"
+                   Padding="20"
+                   CornerRadius="10">
+                <VerticalStackLayout Spacing="15">
+
+                    <!-- Название -->
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Название спектакля *" 
+                               TextColor="White"
+                               FontSize="14"/>
+                        <Entry Text="{Binding Performance.Title}"
+                               TextColor="Black"
+                               BackgroundColor="White"
+                               HeightRequest="45"/>
+                    </VerticalStackLayout>
+
+                    <!-- Жанр -->
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Жанр *" 
+                               TextColor="White"
+                               FontSize="14"/>
+                        <Picker ItemsSource="{Binding Genres}"
+                                SelectedItem="{Binding Performance.Genre}"
+                                BackgroundColor="White"
+                                HeightRequest="45"/>
+                    </VerticalStackLayout>
+
+                    <!-- Описание -->
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Описание" 
+                               TextColor="White"
+                               FontSize="14"/>
+                        <Editor Text="{Binding Performance.Description}"
+                                TextColor="Black"
+                                BackgroundColor="White"
+                                HeightRequest="80"
+                                AutoSize="TextChanges"/>
+                    </VerticalStackLayout>
+
+                    <!-- Дата и время -->
+                    <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                        <VerticalStackLayout Grid.Column="0" Spacing="5">
+                            <Label Text="Дата представления *" 
+                                   TextColor="White"
+                                   FontSize="14"/>
+                            <DatePicker Date="{Binding SelectedDate}"
+                                        BackgroundColor="White"
+                                        HeightRequest="45"/>
+                        </VerticalStackLayout>
+
+                        <VerticalStackLayout Grid.Column="1" Spacing="5">
+                            <Label Text="Время *" 
+                                   TextColor="White"
+                                   FontSize="14"/>
+                            <TimePicker Time="{Binding SelectedTime}"
+                                        BackgroundColor="White"
+                                        HeightRequest="45"/>
+                        </VerticalStackLayout>
+                    </Grid>
+
+                    <!-- Длительность и цена -->
+                    <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                        <VerticalStackLayout Grid.Column="0" Spacing="5">
+                            <Label Text="Длительность (мин) *" 
+                                   TextColor="White"
+                                   FontSize="14"/>
+                            <Entry Text="{Binding Performance.Duration}"
+                                   Keyboard="Numeric"
+                                   TextColor="Black"
+                                   BackgroundColor="White"
+                                   HeightRequest="45"/>
+                        </VerticalStackLayout>
+
+                        <VerticalStackLayout Grid.Column="1" Spacing="5">
+                            <Label Text="Цена билета *" 
+                                   TextColor="White"
+                                   FontSize="14"/>
+                            <Entry Text="{Binding Performance.Price}"
+                                   Keyboard="Numeric"
+                                   TextColor="Black"
+                                   BackgroundColor="White"
+                                   HeightRequest="45"/>
+                        </VerticalStackLayout>
+                    </Grid>
+
+                    <!-- Количество мест -->
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Количество мест в зале *" 
+                               TextColor="White"
+                               FontSize="14"/>
+                        <Entry Text="{Binding Performance.TotalSeats}"
+                               Keyboard="Numeric"
+                               TextColor="Black"
+                               BackgroundColor="White"
+                               HeightRequest="45"/>
+                    </VerticalStackLayout>
+
+                    <!-- URL изображения -->
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="URL постера (опционально)" 
+                               TextColor="White"
+                               FontSize="14"/>
+                        <Entry Text="{Binding Performance.ImageUrl}"
+                               Keyboard="Url"
+                               TextColor="Black"
+                               BackgroundColor="White"
+                               HeightRequest="45"/>
+                    </VerticalStackLayout>
+
+                    <!-- Статус активности -->
+                    <Frame BackgroundColor="#34495e" Padding="10" CornerRadius="5">
+                        <HorizontalStackLayout Spacing="10" VerticalOptions="Center">
+                            <CheckBox IsChecked="{Binding Performance.IsActive}"
+                                      Color="{StaticResource Primary}"
+                                      VerticalOptions="Center"/>
+                            <Label Text="Активное представление"
+                                   TextColor="White"
+                                   FontSize="14"
+                                   VerticalOptions="Center"/>
+                        </HorizontalStackLayout>
+                    </Frame>
+
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Кнопки -->
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                <Button Grid.Column="0"
+                        Text="❌ Отмена"
+                        Command="{Binding CancelCommand}"
+                        BackgroundColor="{StaticResource Tertiary}"
+                        TextColor="White"
+                        HeightRequest="50"
+                        FontSize="16"/>
+
+                <Button Grid.Column="1"
+                        Text="💾 Сохранить"
+                        Command="{Binding SaveCommand}"
+                        BackgroundColor="{StaticResource Primary}"
+                        TextColor="White"
+                        HeightRequest="50"
+                        FontSize="16"
+                        IsEnabled="{Binding IsBusy, Converter={StaticResource InverseBoolConverter}}"/>
+            </Grid>
+
+            <!-- Индикатор загрузки -->
+            <ActivityIndicator IsVisible="{Binding IsBusy}"
+                               IsRunning="{Binding IsBusy}"
+                               Color="{StaticResource Primary}"
+                               HorizontalOptions="Center"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

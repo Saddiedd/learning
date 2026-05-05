@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="marineAPP.MainPage"
+             Title="Морская погода"
+             BackgroundColor="#F7FAFC">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="20">
+
+            <Label Text="🌊 Морская погода" 
+                   FontSize="28" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Center"
+                   TextColor="#2196F3" />
+
+            <Entry x:Name="CityEntry" 
+                   Placeholder="Введите город (например: Sochi)" 
+                   Text="Sochi"
+                   FontSize="16"
+                   HeightRequest="50"
+                   BackgroundColor="black" />
+
+            <!-- Picker для выбора количества дней -->
+            <Frame BackgroundColor="black" Padding="15" BorderColor="#E0E0E0">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Количество дней прогноза:" 
+                           FontSize="16" 
+                           FontAttributes="Bold" />
+                    <Picker x:Name="DaysPicker"
+                            Title="Выберите количество дней"
+                            SelectedIndex="2">
+                        <Picker.Items>
+                            <x:String>1 день</x:String>
+                            <x:String>2 дня</x:String>
+                            <x:String>3 дня</x:String>
+                            <x:String>4 дня</x:String>
+                            <x:String>5 дней</x:String>
+                        </Picker.Items>
+                    </Picker>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Button Text="📡 Получить прогноз" 
+                    Clicked="OnGetWeatherClicked" 
+                    BackgroundColor="#2196F3" 
+                    TextColor="White" 
+                    FontSize="16"
+                    HeightRequest="50"
+                    CornerRadius="10" />
+
+            <ActivityIndicator x:Name="LoadingIndicator" 
+                             IsVisible="False" 
+                             Color="#2196F3"
+                             HorizontalOptions="Center" />
+
+            <!-- ТЕМНОЕ окошко информации -->
+            <Frame x:Name="WeatherFrame" 
+                   IsVisible="False" 
+                   Style="{StaticResource DarkInfoFrame}">
+                <VerticalStackLayout Spacing="12">
+                    <Label x:Name="LocationLabel" 
+                           Style="{StaticResource DarkInfoTitle}"
+                           HorizontalOptions="Center"
+                           TextColor="White"/>
+
+                    <BoxView HeightRequest="1" 
+                             Color="#4A5568" 
+                             HorizontalOptions="Fill" />
+
+                    <!-- Простой Label для вывода всей информации -->
+                    <Label x:Name="WeatherLabel" 
+                           Style="{StaticResource DarkInfoText}"
+                           TextColor="White"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Label x:Name="ErrorLabel"
+                   Text=""
+                   IsVisible="False"
+                   TextColor="#E53E3E"
+                   FontSize="14"
+                   HorizontalOptions="Center" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

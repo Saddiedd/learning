@@ -1,0 +1,1037 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "S:\\Programming\\repos\\Meetings\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\adminpanelpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\adminpanelpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\models\\constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\models\\constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\models\\profilechangerequestwithuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\models\\profilechangerequestwithuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\models\\conversation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\models\\conversation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\models\\complaint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\models\\complaint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\models\\dislike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\models\\dislike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\models\\like.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\models\\like.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\models\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\models\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\models\\authresponce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\models\\authresponce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\viewmodels\\mainpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\viewmodels\\mainpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\services\\recommendationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\services\\recommendationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\services\\searchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\services\\searchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\viewmodels\\searchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\viewmodels\\searchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\services\\interfaces\\idatabaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\services\\interfaces\\idatabaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\chatslistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\chatslistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\chatpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\chatpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\matchespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\matchespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\viewmodels\\userprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\viewmodels\\userprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\viewmodels\\moderatorpanelviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\viewmodels\\moderatorpanelviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\chatpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\chatpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\searchpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\searchpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\viewmodels\\profileviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\viewmodels\\profileviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\converters\\converters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\converters\\converters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\searchpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\searchpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\userprofilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\userprofilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\viewmodels\\matchesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\viewmodels\\matchesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\viewmodels\\chatviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\viewmodels\\chatviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|S:\\Programming\\repos\\Meetings\\Meetings\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Meetings\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\matchespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\matchespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\viewmodels\\chatslistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\viewmodels\\chatslistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\chatslistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\chatslistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\services\\interfaces\\inavigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\services\\interfaces\\inavigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\moderatorpanelpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\moderatorpanelpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\moderatorpanelpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\moderatorpanelpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\viewmodels\\adminpanelviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\viewmodels\\adminpanelviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\adminpanelpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\adminpanelpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\registerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\registerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\viewmodels\\profileeditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\viewmodels\\profileeditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\profileeditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\profileeditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\services\\interfaces\\tabvisibilityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\services\\interfaces\\tabvisibilityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\userprofilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\userprofilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\profileeditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\profileeditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\services\\interfaces\\isearchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\services\\interfaces\\isearchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\services\\interfaces\\irecommendationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\services\\interfaces\\irecommendationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|s:\\programming\\repos\\meetings\\meetings\\views\\profileviewpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D4ECC8-ADB9-40EC-BA94-9E49FCECA900}|Meetings\\Meetings.csproj|solutionrelative:meetings\\views\\profileviewpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Conversation.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Models\\Conversation.cs",
+              "RelativeDocumentMoniker": "Meetings\\Models\\Conversation.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Models\\Conversation.cs",
+              "RelativeToolTip": "Meetings\\Models\\Conversation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T04:15:36.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Constants.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Models\\Constants.cs",
+              "RelativeDocumentMoniker": "Meetings\\Models\\Constants.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Models\\Constants.cs",
+              "RelativeToolTip": "Meetings\\Models\\Constants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T04:10:38.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Meetings\\Services\\AuthService.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Services\\AuthService.cs",
+              "RelativeToolTip": "Meetings\\Services\\AuthService.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAkwNIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T07:50:03.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminPanelPage.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\AdminPanelPage.xaml",
+              "RelativeDocumentMoniker": "Meetings\\Views\\AdminPanelPage.xaml",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\AdminPanelPage.xaml",
+              "RelativeToolTip": "Meetings\\Views\\AdminPanelPage.xaml",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAowJAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-10T22:55:25.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "Meetings\\AppShell.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\AppShell.xaml.cs",
+              "RelativeToolTip": "Meetings\\AppShell.xaml.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAADwvzsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T02:25:44.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\AppShell.xaml",
+              "RelativeDocumentMoniker": "Meetings\\AppShell.xaml",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\AppShell.xaml",
+              "RelativeToolTip": "Meetings\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-10T06:03:08.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProfileChangeRequestWithUser.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Models\\ProfileChangeRequestWithUser.cs",
+              "RelativeDocumentMoniker": "Meetings\\Models\\ProfileChangeRequestWithUser.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Models\\ProfileChangeRequestWithUser.cs",
+              "RelativeToolTip": "Meetings\\Models\\ProfileChangeRequestWithUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T13:31:10.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Message.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Models\\Message.cs",
+              "RelativeDocumentMoniker": "Meetings\\Models\\Message.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Models\\Message.cs",
+              "RelativeToolTip": "Meetings\\Models\\Message.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T04:17:24.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Complaint.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Models\\Complaint.cs",
+              "RelativeDocumentMoniker": "Meetings\\Models\\Complaint.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Models\\Complaint.cs",
+              "RelativeToolTip": "Meetings\\Models\\Complaint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T04:10:40.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "Meetings\\MauiProgram.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\MauiProgram.cs",
+              "RelativeToolTip": "Meetings\\MauiProgram.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwB4AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T19:24:06.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Dislike.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Models\\Dislike.cs",
+              "RelativeDocumentMoniker": "Meetings\\Models\\Dislike.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Models\\Dislike.cs",
+              "RelativeToolTip": "Meetings\\Models\\Dislike.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T20:11:23.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Like.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Models\\Like.cs",
+              "RelativeDocumentMoniker": "Meetings\\Models\\Like.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Models\\Like.cs",
+              "RelativeToolTip": "Meetings\\Models\\Like.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T20:11:05.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "User.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Meetings\\Models\\User.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Models\\User.cs",
+              "RelativeToolTip": "Meetings\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T02:59:02.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthResponce.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Models\\AuthResponce.cs",
+              "RelativeDocumentMoniker": "Meetings\\Models\\AuthResponce.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Models\\AuthResponce.cs",
+              "RelativeToolTip": "Meetings\\Models\\AuthResponce.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T19:51:21.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainPageViewModel.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\MainPageViewModel.cs",
+              "RelativeDocumentMoniker": "Meetings\\ViewModels\\MainPageViewModel.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\MainPageViewModel.cs",
+              "RelativeToolTip": "Meetings\\ViewModels\\MainPageViewModel.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAUwEwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:25:35.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RecommendationService.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Services\\RecommendationService.cs",
+              "RelativeDocumentMoniker": "Meetings\\Services\\RecommendationService.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Services\\RecommendationService.cs",
+              "RelativeToolTip": "Meetings\\Services\\RecommendationService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAEEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:40:48.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SearchService.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Services\\SearchService.cs",
+              "RelativeDocumentMoniker": "Meetings\\Services\\SearchService.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Services\\SearchService.cs",
+              "RelativeToolTip": "Meetings\\Services\\SearchService.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T20:07:16.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SearchViewModel.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\SearchViewModel.cs",
+              "RelativeDocumentMoniker": "Meetings\\ViewModels\\SearchViewModel.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\SearchViewModel.cs",
+              "RelativeToolTip": "Meetings\\ViewModels\\SearchViewModel.cs",
+              "ViewState": "AgIAANkBAAAAAAAAAIAwwPUBAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T23:39:50.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Services\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "Meetings\\Services\\DatabaseService.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Services\\DatabaseService.cs",
+              "RelativeToolTip": "Meetings\\Services\\DatabaseService.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAlwE4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T10:40:34.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserProfile.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Models\\UserProfile.cs",
+              "RelativeDocumentMoniker": "Meetings\\Models\\UserProfile.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Models\\UserProfile.cs",
+              "RelativeToolTip": "Meetings\\Models\\UserProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T14:01:35.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IDatabaseService.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Services\\Interfaces\\IDatabaseService.cs",
+              "RelativeDocumentMoniker": "Meetings\\Services\\Interfaces\\IDatabaseService.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Services\\Interfaces\\IDatabaseService.cs",
+              "RelativeToolTip": "Meetings\\Services\\Interfaces\\IDatabaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T23:51:48.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Meetings\\Services\\Interfaces\\IAuthService.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "Meetings\\Services\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T01:33:42.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ChatPage.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\ChatPage.xaml",
+              "RelativeDocumentMoniker": "Meetings\\Views\\ChatPage.xaml",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\ChatPage.xaml",
+              "RelativeToolTip": "Meetings\\Views\\ChatPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-10T04:21:16.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MatchesPage.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\MatchesPage.xaml",
+              "RelativeDocumentMoniker": "Meetings\\Views\\MatchesPage.xaml",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\MatchesPage.xaml",
+              "RelativeToolTip": "Meetings\\Views\\MatchesPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-09T23:48:48.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ChatPage.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\ChatPage.xaml.cs",
+              "RelativeDocumentMoniker": "Meetings\\Views\\ChatPage.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\ChatPage.xaml.cs",
+              "RelativeToolTip": "Meetings\\Views\\ChatPage.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAwwC4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T04:21:24.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ChatsListPage.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\ChatsListPage.xaml",
+              "RelativeDocumentMoniker": "Meetings\\Views\\ChatsListPage.xaml",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\ChatsListPage.xaml",
+              "RelativeToolTip": "Meetings\\Views\\ChatsListPage.xaml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-10T05:59:03.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UserProfileViewModel.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\UserProfileViewModel.cs",
+              "RelativeDocumentMoniker": "Meetings\\ViewModels\\UserProfileViewModel.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\UserProfileViewModel.cs",
+              "RelativeToolTip": "Meetings\\ViewModels\\UserProfileViewModel.cs",
+              "ViewState": "AgIAANkAAAAAAAAAAAAnwEYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T00:14:06.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "Meetings\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "Meetings\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAowKUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T05:44:43.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ModeratorPanelViewModel.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\ModeratorPanelViewModel.cs",
+              "RelativeDocumentMoniker": "Meetings\\ViewModels\\ModeratorPanelViewModel.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\ModeratorPanelViewModel.cs",
+              "RelativeToolTip": "Meetings\\ViewModels\\ModeratorPanelViewModel.cs",
+              "ViewState": "AgIAAFsBAAAAAAAAAAAwwHUBAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T00:11:11.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "SearchPage.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\SearchPage.xaml",
+              "RelativeDocumentMoniker": "Meetings\\Views\\SearchPage.xaml",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\SearchPage.xaml",
+              "RelativeToolTip": "Meetings\\Views\\SearchPage.xaml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwEIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-09T23:53:37.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\MainPage.xaml",
+              "RelativeDocumentMoniker": "Meetings\\Views\\MainPage.xaml",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\MainPage.xaml",
+              "RelativeToolTip": "Meetings\\Views\\MainPage.xaml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwFwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-09T21:25:24.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ProfileViewViewModel.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\ProfileViewViewModel.cs",
+              "RelativeDocumentMoniker": "Meetings\\ViewModels\\ProfileViewViewModel.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\ProfileViewViewModel.cs",
+              "RelativeToolTip": "Meetings\\ViewModels\\ProfileViewViewModel.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAD4v20AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:38:43.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Meetings\\App.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\App.xaml.cs",
+              "RelativeToolTip": "Meetings\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T06:29:59.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Converters.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Converters\\Converters.cs",
+              "RelativeDocumentMoniker": "Meetings\\Converters\\Converters.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Converters\\Converters.cs",
+              "RelativeToolTip": "Meetings\\Converters\\Converters.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwB0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T10:02:57.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SearchPage.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\SearchPage.xaml.cs",
+              "RelativeDocumentMoniker": "Meetings\\Views\\SearchPage.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\SearchPage.xaml.cs",
+              "RelativeToolTip": "Meetings\\Views\\SearchPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T23:40:35.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UserProfilePage.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\UserProfilePage.xaml.cs",
+              "RelativeDocumentMoniker": "Meetings\\Views\\UserProfilePage.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\UserProfilePage.xaml.cs",
+              "RelativeToolTip": "Meetings\\Views\\UserProfilePage.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T03:23:59.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ChatViewModel.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\ChatViewModel.cs",
+              "RelativeDocumentMoniker": "Meetings\\ViewModels\\ChatViewModel.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\ChatViewModel.cs",
+              "RelativeToolTip": "Meetings\\ViewModels\\ChatViewModel.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAmwKUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T00:14:30.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "MatchesViewModel.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\MatchesViewModel.cs",
+              "RelativeDocumentMoniker": "Meetings\\ViewModels\\MatchesViewModel.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\MatchesViewModel.cs",
+              "RelativeToolTip": "Meetings\\ViewModels\\MatchesViewModel.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwDAAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T00:14:50.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "App.g.i.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeDocumentMoniker": "Meetings\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeToolTip": "Meetings\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAmwEoAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T00:21:34.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "MatchesPage.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\MatchesPage.xaml.cs",
+              "RelativeDocumentMoniker": "Meetings\\Views\\MatchesPage.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\MatchesPage.xaml.cs",
+              "RelativeToolTip": "Meetings\\Views\\MatchesPage.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T23:48:40.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "Meetings\\Views\\LoginPage.xaml",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\LoginPage.xaml",
+              "RelativeToolTip": "Meetings\\Views\\LoginPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-10T02:19:26.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ChatsListViewModel.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\ChatsListViewModel.cs",
+              "RelativeDocumentMoniker": "Meetings\\ViewModels\\ChatsListViewModel.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\ChatsListViewModel.cs",
+              "RelativeToolTip": "Meetings\\ViewModels\\ChatsListViewModel.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAmwIEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T00:14:18.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ChatsListPage.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\ChatsListPage.xaml.cs",
+              "RelativeDocumentMoniker": "Meetings\\Views\\ChatsListPage.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\ChatsListPage.xaml.cs",
+              "RelativeToolTip": "Meetings\\Views\\ChatsListPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T05:32:45.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "Meetings\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "Meetings\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwB4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T00:14:16.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "INavigationService.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Services\\Interfaces\\INavigationService.cs",
+              "RelativeDocumentMoniker": "Meetings\\Services\\Interfaces\\INavigationService.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Services\\Interfaces\\INavigationService.cs",
+              "RelativeToolTip": "Meetings\\Services\\Interfaces\\INavigationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T14:03:08.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ModeratorPanelPage.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\ModeratorPanelPage.xaml",
+              "RelativeDocumentMoniker": "Meetings\\Views\\ModeratorPanelPage.xaml",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\ModeratorPanelPage.xaml",
+              "RelativeToolTip": "Meetings\\Views\\ModeratorPanelPage.xaml",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAIwJkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-10T05:43:11.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Meetings\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "Meetings\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAADEAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T02:19:05.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ModeratorPanelPage.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\ModeratorPanelPage.xaml.cs",
+              "RelativeDocumentMoniker": "Meetings\\Views\\ModeratorPanelPage.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\ModeratorPanelPage.xaml.cs",
+              "RelativeToolTip": "Meetings\\Views\\ModeratorPanelPage.xaml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAgwBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T22:33:17.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "AdminPanelViewModel.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\AdminPanelViewModel.cs",
+              "RelativeDocumentMoniker": "Meetings\\ViewModels\\AdminPanelViewModel.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\AdminPanelViewModel.cs",
+              "RelativeToolTip": "Meetings\\ViewModels\\AdminPanelViewModel.cs",
+              "ViewState": "AgIAACYBAAAAAAAAAAAQwDUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T00:14:11.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "App.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\App.xaml",
+              "RelativeDocumentMoniker": "Meetings\\App.xaml",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\App.xaml",
+              "RelativeToolTip": "Meetings\\App.xaml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwBYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-10T06:24:51.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "AdminPanelPage.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\AdminPanelPage.xaml.cs",
+              "RelativeDocumentMoniker": "Meetings\\Views\\AdminPanelPage.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\AdminPanelPage.xaml.cs",
+              "RelativeToolTip": "Meetings\\Views\\AdminPanelPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T10:07:05.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ProfileEditViewModel.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\ProfileEditViewModel.cs",
+              "RelativeDocumentMoniker": "Meetings\\ViewModels\\ProfileEditViewModel.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\ViewModels\\ProfileEditViewModel.cs",
+              "RelativeToolTip": "Meetings\\ViewModels\\ProfileEditViewModel.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAAAHEAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T22:59:55.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "RegisterPage.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\RegisterPage.xaml.cs",
+              "RelativeDocumentMoniker": "Meetings\\Views\\RegisterPage.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\RegisterPage.xaml.cs",
+              "RelativeToolTip": "Meetings\\Views\\RegisterPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T00:57:18.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "Meetings\\Views\\LoginPage.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\LoginPage.xaml.cs",
+              "RelativeToolTip": "Meetings\\Views\\LoginPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T03:53:44.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ProfileEditPage.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\ProfileEditPage.xaml",
+              "RelativeDocumentMoniker": "Meetings\\Views\\ProfileEditPage.xaml",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\ProfileEditPage.xaml",
+              "RelativeToolTip": "Meetings\\Views\\ProfileEditPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-09T22:59:44.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "RegisterPage.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\RegisterPage.xaml",
+              "RelativeDocumentMoniker": "Meetings\\Views\\RegisterPage.xaml",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\RegisterPage.xaml",
+              "RelativeToolTip": "Meetings\\Views\\RegisterPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-10T07:55:35.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "TabVisibilityService.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Services\\Interfaces\\TabVisibilityService.cs",
+              "RelativeDocumentMoniker": "Meetings\\Services\\Interfaces\\TabVisibilityService.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Services\\Interfaces\\TabVisibilityService.cs",
+              "RelativeToolTip": "Meetings\\Services\\Interfaces\\TabVisibilityService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T07:47:46.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "Meetings\\Views\\MainPage.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\MainPage.xaml.cs",
+              "RelativeToolTip": "Meetings\\Views\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T21:25:22.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "UserProfilePage.xaml",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\UserProfilePage.xaml",
+              "RelativeDocumentMoniker": "Meetings\\Views\\UserProfilePage.xaml",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\UserProfilePage.xaml",
+              "RelativeToolTip": "Meetings\\Views\\UserProfilePage.xaml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAGsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-10T03:51:39.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ProfileEditPage.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\ProfileEditPage.xaml.cs",
+              "RelativeDocumentMoniker": "Meetings\\Views\\ProfileEditPage.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\ProfileEditPage.xaml.cs",
+              "RelativeToolTip": "Meetings\\Views\\ProfileEditPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T22:33:10.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "IRecommendationService.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Services\\Interfaces\\IRecommendationService.cs",
+              "RelativeDocumentMoniker": "Meetings\\Services\\Interfaces\\IRecommendationService.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Services\\Interfaces\\IRecommendationService.cs",
+              "RelativeToolTip": "Meetings\\Services\\Interfaces\\IRecommendationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T05:08:42.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "ISearchService.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Services\\Interfaces\\ISearchService.cs",
+              "RelativeDocumentMoniker": "Meetings\\Services\\Interfaces\\ISearchService.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Services\\Interfaces\\ISearchService.cs",
+              "RelativeToolTip": "Meetings\\Services\\Interfaces\\ISearchService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T01:35:47.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "ProfileViewPage.xaml.cs",
+              "DocumentMoniker": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\ProfileViewPage.xaml.cs",
+              "RelativeDocumentMoniker": "Meetings\\Views\\ProfileViewPage.xaml.cs",
+              "ToolTip": "S:\\Programming\\repos\\Meetings\\Meetings\\Views\\ProfileViewPage.xaml.cs",
+              "RelativeToolTip": "Meetings\\Views\\ProfileViewPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T22:31:11.328Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

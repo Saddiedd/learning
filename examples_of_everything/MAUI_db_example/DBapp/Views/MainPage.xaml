@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DBapp.Views.MainPage"
+             Title="Театральная касса"
+             x:Name="ThisPage">
+
+	<ScrollView>
+		<VerticalStackLayout Padding="20" Spacing="20">
+
+			<Label Text="Добро пожаловать в театр!"
+                   FontSize="24"
+                   HorizontalOptions="Center"
+                   TextColor="{StaticResource Primary}"/>
+
+			<!-- Панель пользователя -->
+			<Frame BackgroundColor="{StaticResource Primary}"
+                   CornerRadius="0"
+                   Padding="15,10"
+                   Margin="0,0,0,10">
+				<Grid ColumnDefinitions="*,Auto">
+					<Label Grid.Column="0"
+                           Text="{Binding UserInfo}"
+                           TextColor="White"
+                           FontSize="14"/>
+
+					<Button Grid.Column="1"
+                            Text="🚪 Выйти"
+                            Clicked="OnLogoutClicked"
+                            BackgroundColor="Transparent"
+                            TextColor="White"
+                            BorderColor="White"
+                            BorderWidth="1"
+                            HeightRequest="35"
+                            FontSize="12"/>
+				</Grid>
+			</Frame>
+
+			<Frame BackgroundColor="{StaticResource Secondary}"
+                   Padding="15"
+                   CornerRadius="10">
+				<VerticalStackLayout Spacing="10">
+					<Label Text="Афиша представлений"
+                           FontSize="18"
+                           FontAttributes="Bold"
+                           TextColor="White"/>
+					<Label Text="Выберите спектакль для бронирования билетов"
+                           TextColor="White"/>
+				</VerticalStackLayout>
+
+				<Label Text="Диагностика навигации" FontAttributes="Bold" HorizontalOptions="Center"/>
+
+				
+			</Frame>
+
+			<!-- Кнопки навигации -->
+			<Button Text="📅 Афиша представлений"
+                    Command="{Binding NavigateToPerformancesCommand}"
+                    BackgroundColor="{StaticResource Primary}"
+                    TextColor="White"
+                    HeightRequest="60"
+                    FontSize="16"/>
+
+			<Button Text="🎫 Мои бронирования"
+                    Command="{Binding NavigateToBookingsCommand}"
+                    BackgroundColor="{StaticResource Tertiary}"
+                    TextColor="White"
+                    HeightRequest="60"
+                    FontSize="16"/>
+
+			<Button Text="ℹ️ О театре"
+                    Command="{Binding ShowAboutCommand}"
+                    BackgroundColor="{StaticResource Secondary}"
+                    TextColor="White"
+                    HeightRequest="60"
+                    FontSize="16"/>
+
+			<!-- ТЕСТОВАЯ КНОПКА -->
+			<Button Text="🔧 ТЕСТ: Проверить BindingContext"
+                    Clicked="OnTestBindingContextClicked"
+                    BackgroundColor="Red"
+                    TextColor="White"
+                    HeightRequest="50"/>
+
+			<Button Text="🔧 ТЕСТ: Shell.Current состояние"
+						Clicked="OnTestShellStateClicked"
+						BackgroundColor="Orange"
+						TextColor="White"/>
+
+			<Button Text="🔧 ТЕСТ: Перейти на PerformancesPage"
+					Clicked="OnTestPerformancesClicked"
+					BackgroundColor="Green"
+					TextColor="White"/>
+
+			<Button Text="🔧 ТЕСТ: Перейти на BookingsPage"
+					Clicked="OnTestBookingsClicked"
+					BackgroundColor="Blue"
+					TextColor="White"/>
+
+			<Button Text="🔧 ТЕСТ: Информация о табах"
+                Clicked="OnTestTabsInfo"
+                BackgroundColor="Purple"
+                TextColor="White"
+                HeightRequest="50"/>
+
+		</VerticalStackLayout>
+	</ScrollView>
+</ContentPage>

@@ -1,0 +1,4 @@
+numpy>=1.23
+opencv-python>=4.8
+cryptography>=41.0
+reedsolo>=1.7

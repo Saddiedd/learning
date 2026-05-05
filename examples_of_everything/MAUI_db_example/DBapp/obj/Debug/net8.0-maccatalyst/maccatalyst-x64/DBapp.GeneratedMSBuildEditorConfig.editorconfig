@@ -1,0 +1,91 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net8.0-maccatalyst
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = DBapp
+build_property.ProjectDir = S:\Programming\repos\DBapp\DBapp\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[S:/Programming/repos/DBapp/DBapp/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DBapp.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[S:/Programming/repos/DBapp/DBapp/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DBapp.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[S:/Programming/repos/DBapp/DBapp/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DBapp.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[S:/Programming/repos/DBapp/DBapp/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DBapp.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[S:/Programming/repos/DBapp/DBapp/Views/AddPerformancePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DBapp.Views.AddPerformancePage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\AddPerformancePage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\AddPerformancePage.xaml
+
+[S:/Programming/repos/DBapp/DBapp/Views/BookingPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DBapp.Views.BookingPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\BookingPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\BookingPage.xaml
+
+[S:/Programming/repos/DBapp/DBapp/Views/BookingsPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DBapp.Views.BookingsPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\BookingsPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\BookingsPage.xaml
+
+[S:/Programming/repos/DBapp/DBapp/Views/EditPerformancePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DBapp.Views.EditPerformancePage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\EditPerformancePage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\EditPerformancePage.xaml
+
+[S:/Programming/repos/DBapp/DBapp/Views/LoginPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DBapp.Views.LoginPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\LoginPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\LoginPage.xaml
+
+[S:/Programming/repos/DBapp/DBapp/Views/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DBapp.Views.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\MainPage.xaml
+
+[S:/Programming/repos/DBapp/DBapp/Views/PerformanceManagementPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DBapp.Views.PerformanceManagementPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\PerformanceManagementPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\PerformanceManagementPage.xaml
+
+[S:/Programming/repos/DBapp/DBapp/Views/PerformancesPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = DBapp.Views.PerformancesPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\PerformancesPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\PerformancesPage.xaml

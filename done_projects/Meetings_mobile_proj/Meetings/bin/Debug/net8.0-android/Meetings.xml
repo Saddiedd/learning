@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Meetings</name>
+    </assembly>
+    <members>
+        <member name="T:Meetings.Converters.IsOwnMessageConverter">
+            <summary>
+            Преобразует индекс вкладки в цвет кнопки (синий если активна, серый если нет)
+            Используется: SelectedTab=0 с ConverterParameter=0 → DodgerBlue
+            </summary>
+            <summary>
+            Преобразует индекс вкладки в видимость элемента (true если совпадает с параметром)
+            Используется: IsVisible="{Binding SelectedTab, Converter={StaticResource IntToVisibleConverter}, ConverterParameter=0}"
+            </summary>
+        </member>
+        <member name="T:Meetings.Converters.BoolToVisibleConverter">
+            <summary>
+            Преобразует bool в видимость (true → Visible, false → Collapsed)
+            Используется: IsVisible="{Binding IsBlocked}"
+            </summary>
+        </member>
+        <member name="T:Meetings.Converters.StatusColorConverter">
+            <summary>
+            Преобразует строку статуса в цвет (для визуализации статуса жалобы/заявки)
+            Open → Red, Approved → Green, Rejected → Gray
+            Используется: TextColor="{Binding Status, Converter={StaticResource StatusColorConverter}}"
+            </summary>
+        </member>
+        <member name="T:Meetings.Converters.GreaterThanZeroConverter">
+            <summary>
+            Проверяет, больше ли значение нуля (для видимости бейджей с количеством)
+            Используется: IsVisible="{Binding UnreadCount, Converter={StaticResource GreaterThanZeroConverter}}"
+            </summary>
+            
+        </member>
+        <member name="T:Meetings.Converters.DateTimeConverter">
+            <summary>
+            Форматирует дату в строку "dd.MM.yyyy HH:mm"
+            Используется: Text="{Binding CreatedAt, Converter={StaticResource DateTimeConverter}}"
+            </summary>
+        </member>
+        <member name="T:Meetings.Converters.BlockStatusConverter">
+            <summary>
+            Преобразует bool в текст кнопки (true → "Разблокировать", false → "Заблокировать")
+            Используется: Text="{Binding IsBlocked, Converter={StaticResource BlockStatusConverter}}"
+            </summary>
+        </member>
+    </members>
+</doc>

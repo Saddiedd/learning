@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DBapp.Views.BookingPage"
+             xmlns:viewmodels="clr-namespace:DBapp.ViewModels"
+             xmlns:models="clr-namespace:DBapp.Models"
+             Title="Бронирование мест">
+
+	
+	<Grid RowDefinitions="Auto,*,Auto">
+
+		<!-- Информация о представлении -->
+		<Frame Grid.Row="0" BackgroundColor="{StaticResource Primary}" Padding="15">
+			<Label Text="{Binding SelectedPerformance.Title, StringFormat='Спектакль: {0}'}"
+                   TextColor="White"
+                   FontSize="16"
+                   FontAttributes="Bold"/>
+		</Frame>
+
+		<!-- Сетка мест -->
+		<ScrollView Grid.Row="1">
+			<CollectionView ItemsSource="{Binding AvailableSeats}"
+                          SelectionMode="Multiple"
+                          SelectedItems="{Binding SelectedSeats}">
+
+				<CollectionView.ItemTemplate>
+					<DataTemplate x:DataType="models:Seat">
+						<Grid Padding="10" ColumnDefinitions="*,Auto">
+
+							<Frame BackgroundColor="{Binding IsAvailable, Converter={StaticResource AvailableToColorConverter}}"
+                                   Padding="15"
+                                   CornerRadius="5">
+
+								<Frame.GestureRecognizers>
+									<TapGestureRecognizer
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type viewmodels:BookingViewModel}}, Path=SeatSelectedCommand}"
+                                        CommandParameter="{Binding .}"/>
+								</Frame.GestureRecognizers>
+
+								<VerticalStackLayout>
+									<Label Text="{Binding SeatInfo}"
+                                           FontSize="14"
+                                           FontAttributes="Bold"
+                                           TextColor="White"/>
+
+									<Label Text="{Binding CalculatedPrice, StringFormat='{0} руб.'}"
+                                           FontSize="12"
+                                           TextColor="LightGray"/>
+								</VerticalStackLayout>
+							</Frame>
+
+							<CheckBox Grid.Column="1"
+                                      IsChecked="{Binding IsAvailable}"
+                                      VerticalOptions="Center"/>
+						</Grid>
+					</DataTemplate>
+				</CollectionView.ItemTemplate>
+			</CollectionView>
+		</ScrollView>
+
+		<!-- Панель бронирования -->
+		<Frame Grid.Row="2" BackgroundColor="{StaticResource Secondary}" Padding="15">
+			<Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto" ColumnSpacing="10">
+
+				<Label Grid.Row="0" Grid.Column="0"
+                       Text="Выбрано мест:"
+                       TextColor="White"
+                       FontSize="14"/>
+
+				<Label Grid.Row="0" Grid.Column="1"
+                       Text="{Binding SelectedSeatsCount}"
+                       TextColor="White"
+                       FontSize="14"
+                       FontAttributes="Bold"
+                       HorizontalOptions="End"/>
+
+				<Label Grid.Row="1" Grid.Column="0"
+                       Text="Общая стоимость:"
+                       TextColor="White"
+                       FontSize="14"/>
+
+				<Label Grid.Row="1" Grid.Column="1"
+                       Text="{Binding TotalPrice, StringFormat='{0} руб.'}"
+                       TextColor="Gold"
+                       FontSize="16"
+                       FontAttributes="Bold"
+                       HorizontalOptions="End"/>
+
+				<Button Grid.Row="0" Grid.RowSpan="2" Grid.ColumnSpan="2"
+                        Text="🛒 Забронировать"
+                        Command="{Binding BookCommand}"
+                        BackgroundColor="{StaticResource Tertiary}"
+                        TextColor="White"
+                        FontSize="16"
+                        HeightRequest="50"
+                        CornerRadius="25"/>
+			</Grid>
+		</Frame>
+
+	</Grid>
+</ContentPage>
